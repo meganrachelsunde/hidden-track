@@ -155,14 +155,14 @@ const sHz=s=>s.hz||hzOf(s[0]+s[1]);
 /* Short memory: the same question on the same day keeps its song; otherwise the record
    won't repeat any of your recent answers. Stored only in this browser. */
 const MEM={get(k,d){try{return JSON.parse(localStorage.getItem("ht."+k))||d}catch(e){return d}},set(k,v){try{localStorage.setItem("ht."+k,JSON.stringify(v))}catch(e){}}};
-function choose(q,fq,songs=SONGS,ns=""){const key=ns+norm(q)+"|"+ck+"|"+day,asked=MEM.get("asked",{});
+function choose(q,fq,songs=SONGS,ns=""){const key=ns+norm(q)+"|"+ck+"|"+day,asked=MEM.get("asked",{}),id=s=>s[0]+"|"+s[1];
   const ranked=songs.map(s=>[cents(fq,sHz(s)),s]).sort((a,b)=>a[0]-b[0]);
-  const prev=asked[key]&&songs.find(s=>s[0]===asked[key]);
+  const prev=asked[key]&&songs.find(s=>id(s)===asked[key]);
   if(prev)return[prev,ranked.find(r=>r[1]===prev)[0]];
   const recent=MEM.get(ns+"recent",[]),keep=Math.min(40,songs.length-1);
-  const pickR=ranked.find(r=>!recent.includes(r[1][0]))||ranked[0];
-  MEM.set(ns+"recent",[pickR[1][0],...recent.filter(t=>t!==pickR[1][0])].slice(0,keep));
-  asked[key]=pickR[1][0];const ks=Object.keys(asked);if(ks.length>200)delete asked[ks[0]];MEM.set("asked",asked);
+  const pickR=ranked.find(r=>!recent.includes(id(r[1])))||ranked[0],pid=id(pickR[1]);
+  MEM.set(ns+"recent",[pid,...recent.filter(t=>t!==pid)].slice(0,keep));
+  asked[key]=pid;const ks=Object.keys(asked);if(ks.length>200)delete asked[ks[0]];MEM.set("asked",asked);
   return[pickR[1],pickR[0]]}
 /* The Dis Track: a song outside Side A, from the slice of DIS whose verdict opposes Side A's. */
 function chooseDis(q,fq,a){const want=OPP[a[2]]||"N",pool=DIS.filter(d=>d[2]===want);return choose(q,fq,pool.length?pool:DIS,"dis|")}
