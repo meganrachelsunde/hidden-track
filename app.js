@@ -1,4 +1,4 @@
-const ORDER=["friends","love","career","mystery","future","myself","style"];
+const ORDER=["love","career","mystery","future","myself","style"];
 /* One shared catalog. Categories only set the questions; any song can answer any of them.
    Even pitch slices: each song owns an equal share of the 110–1320 Hz scale,
    in an order shuffled by its title, so no song hogs the answers. */
@@ -118,7 +118,7 @@ $("grid").onclick=e=>{const b=e.target.closest(".trk");if(b)pick(b.dataset.k)};
 
 /* question openers: tap one, finish it in your own words */
 const STEMS={"vibe": ["What is the universe trying to tell me about", "What's hiding in plain sight about", "What am I about to find out about", "What's the hidden track in", "What would my future self whisper about", "What secret am I keeping from myself about", "What's quietly shifting in", "What door is opening in"], "dis": ["What is the universe trying to tell me about", "What's the real tea about", "Who's not telling me the truth about", "What's the plot twist in", "What am I too proud to admit about", "What red flag am I calling a vibe in", "What would the group chat say about", "What will I regret not saying about"]};
-const SUBJ={friends:"my friends and family",love:"love",career:"my work",mystery:"the signs I keep seeing",future:"what's coming",myself:"myself",style:"how I show up"};
+const SUBJ={love:"love",career:"my work",mystery:"the signs I keep seeing",future:"what's coming",myself:"myself",style:"how I show up"};
 const stems=()=>petty?STEMS.dis:STEMS.vibe;
 function renderQs(){const v=$("qin").value.trim().toLowerCase();const list=stems().filter(q=>!v||q.toLowerCase().startsWith(v));
   $("qs").innerHTML=`<div class="qs-cap">Start with</div>`+list.map((q,i)=>`<button class="q" type="button" role="option" data-s="${q}"><span>${String(i+1).padStart(2,"0")}</span>${q} …</button>`).join("");return list.length}

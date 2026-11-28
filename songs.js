@@ -1028,9 +1028,6 @@ const SONGS=[
 ["When I'm at Home", "The Maine", "Y", "Home is where this belongs. Yes.", "At home. Sweatpants. Yes."]
 ];
 const CATS={
- friends:{name:"Friends & Family",emo:"🫶",color:"#8a9a7b",
-  qs:["Should I apologize?","Do my friends like my partner?","Is this friendship one-sided?","Should I call my mom?"],
-  fun:["Can I leave the group chat without drama?","Is it rude to bring Tupperware to Thanksgiving?","Can I RSVP “maybe” and just not go?","Who stole my good scissors?"]},
  love:{name:"Love",emo:"💘",color:"#b0605a",
   qs:["Does my crush like me back?","Is this a situationship?","Is my ex still into me?","Should I make it official?"],
   fun:["Should I text him at 2am?","Is “wyd” a love language?","Is he thinking about me or the Roman Empire?","Should I accidentally run into my ex at Publix?"]},
