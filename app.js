@@ -225,12 +225,12 @@ function reveal(q,s,bd){last=s;buzz.lock();const [t,a,v]=s,h=hash(t),c=cat.color
   $("asked").textContent="“"+q+"”";$("reading").textContent=s[3];liner(s,bd,isDis);
   const term=encodeURIComponent(t+" "+a);
   $("links").innerHTML=`<a href="https://open.spotify.com/search/${term}" target="_blank" rel="noopener">Spotify ↗</a><a href="https://music.apple.com/us/search?term=${term}" target="_blank" rel="noopener">Apple Music ↗</a><a href="https://www.youtube.com/results?search_query=${term}" target="_blank" rel="noopener">YouTube ↗</a>`;
-  $("v-ans").classList.toggle("veiled",!reduce);show("ans");requestAnimationFrame(()=>smoke($("swrap")));
+  show("ans");
 }
 function liftArm(){setArm(0,true);setTimeout(()=>{if(ARM.target===0)ARM.liftT=0},1100)}
 $("go").onclick=()=>{dropNeedle();show("cats")};
-$("again").onclick=()=>{if(smokeRun){smokeRun.stop();smokeRun=null}liftArm();setQ("");show("ask")};
-$("other").onclick=()=>{if(smokeRun){smokeRun.stop();smokeRun=null}liftArm();show("cats")};
+$("again").onclick=()=>{liftArm();setQ("");show("ask")};
+$("other").onclick=()=>{liftArm();show("cats")};
 
 /* ================= haptics =================
    Android: the Vibration API drives the motor directly (buzz that builds while you hold).
@@ -321,55 +321,15 @@ sizeAll();requestAnimationFrame(raf);setTimeout(()=>frame(performance.now()),0);
 
 /* ================= liner notes: the record talks a little =================
    A short readout above the reading. Playful, a little nosy, never the same twice in a row. */
-const LOGA=["needle down. the record cleared its throat.","pitch match at {hz} Hz. suspiciously close.","cross-checked {n} sleeves. one of them blinked.","drift {c}¢. close enough for fate.","the record listened twice. it's sure.","the smoke had notes. we kept the good ones.","dust in the groove. we left it. it's honest.","signal found under a lot of overthinking.","your question hummed in a minor key. noted.","checked the hidden track. it was already awake."];
+const LOGA=["needle down. the record cleared its throat.","pitch match at {hz} Hz. suspiciously close.","cross-checked {n} sleeves. one of them blinked.","drift {c}¢. close enough for fate.","the record listened twice. it's sure.","the B-side had notes. we kept the good ones.","dust in the groove. we left it. it's honest.","signal found under a lot of overthinking.","your question hummed in a minor key. noted.","checked the hidden track. it was already awake."];
 const LOGB={A:["filed under: things you already knew.","the record says it gently. once.","tone: sincere. mostly.","side A is being nice about it. for now."],
   D:["filed under: receipts.","petty level {p}/5. the record is not sorry.","side A was too polite. here's the other take.","tone: unbothered. slightly smug."]};
 let lastLog=-1;
 function liner(s,bd,isDis){const el=$("log");if(!el)return;const h=hash(s[0]+lastQ);let i=h%LOGA.length;if(i===lastLog)i=(i+1)%LOGA.length;lastLog=i;
   const fill=t=>t.replace("{hz}",(qHz(lastQ)).toFixed(1)).replace("{n}",(SONGS.length+DIS.length).toLocaleString()).replace("{c}",Math.round(bd||0)).replace("{p}",1+h%5);
-  const pool=LOGB[isDis?"D":"A"],sure=Math.max(61,Math.min(99,Math.round(99-(bd||0)/6-(h>>9)%23)));
-  el.innerHTML=[fill(LOGA[i]),fill(pool[(h>>5)%pool.length])].map(t=>`<span>› ${t}</span>`).join("")+
+  const pool=LOGB[isDis?"D":"A"],sure=Math.max(61,Math.min(99,Math.round(99-(bd||0)/6-(h>>>9)%23)));
+  el.innerHTML=[fill(LOGA[i]),fill(pool[(h>>>5)%pool.length])].map(t=>`<span>› ${t}</span>`).join("")+
     `<span class="vd">verdict: <b>${VERD[s[2]]||"?"}</b> · certainty ${sure}%</span>`}
-
-/* ================= smoke reveal =================
-   The sleeve arrives under smoke. Rub it away with a finger or the cursor; once enough is
-   cleared, the rest drifts off and the reading appears. Reduced motion: no smoke. */
-let smokeRun=null;
-function smoke(wrap){if(smokeRun){smokeRun.stop();smokeRun=null}
-  const ans=$("v-ans"),sl=wrap.querySelector(".sleeve");
-  if(reduce||!sl){ans.classList.remove("veiled");return}
-  ans.classList.add("veiled");
-  const cv=document.createElement("canvas");cv.className="smoke";sl.appendChild(cv);
-  const tip=document.createElement("div");tip.className="smoke-tip";tip.textContent="Clear the smoke";sl.appendChild(tip);
-  const d=Math.min(2,devicePixelRatio||1),W=sl.clientWidth||320,H=sl.clientHeight||320;cv.width=W*d;cv.height=H*d;
-  const g=cv.getContext("2d");g.scale(d,d);
-  const mask=document.createElement("canvas");mask.width=W;mask.height=H;const m=mask.getContext("2d");
-  const puffs=Array.from({length:26},(_,i)=>({x:Math.random()*W,y:Math.random()*H,r:W*(.22+Math.random()*.3),vx:(Math.random()-.5)*.25,vy:-.12-Math.random()*.25,a:.35+Math.random()*.35,s:Math.random()*6.28}));
-  let alive=true,fade=1,done=false,lastP=null,rubbed=0;
-  function draw(t){if(!alive)return;g.globalCompositeOperation="source-over";g.clearRect(0,0,W,H);
-    g.fillStyle=`rgba(46,44,46,${.985*fade})`;g.fillRect(0,0,W,H);
-    for(const p of puffs){p.x+=p.vx+Math.sin(t*.0004+p.s)*.15;p.y+=p.vy;if(p.y<-p.r){p.y=H+p.r;p.x=Math.random()*W}
-      const gr=g.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);const al=p.a*fade*(.75+.25*Math.sin(t*.001+p.s));
-      gr.addColorStop(0,`rgba(205,199,188,${al})`);gr.addColorStop(.55,`rgba(140,135,128,${al*.5})`);gr.addColorStop(1,"rgba(90,86,82,0)");
-      g.fillStyle=gr;g.beginPath();g.arc(p.x,p.y,p.r,0,6.283);g.fill()}
-    g.globalCompositeOperation="destination-out";g.drawImage(mask,0,0,W,H);
-    if(done){fade-=.03;if(fade<=0){stop();return}}
-    requestAnimationFrame(draw)}
-  function rub(x,y){const r=Math.max(26,W*.11);
-    if(lastP){m.lineCap="round";m.lineWidth=r*2;m.strokeStyle="rgba(0,0,0,1)";m.beginPath();m.moveTo(lastP[0],lastP[1]);m.lineTo(x,y);m.stroke()}
-    const gr=m.createRadialGradient(x,y,0,x,y,r*1.3);gr.addColorStop(0,"rgba(0,0,0,1)");gr.addColorStop(1,"rgba(0,0,0,0)");m.fillStyle=gr;m.beginPath();m.arc(x,y,r*1.3,0,6.283);m.fill();
-    lastP=[x,y];if(++rubbed%6===0)check()}
-  function check(){if(done)return;const px=m.getImageData(0,0,W,H).data;let c=0,n=0;for(let i=3;i<px.length;i+=4*97){n++;if(px[i]>128)c++}
-    if(c/n>.42)release()}
-  function release(){if(done)return;done=true;tip.remove();ans.classList.remove("veiled");try{buzz.lock()}catch(e){}}
-  const pos=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height]};
-  cv.addEventListener("pointerdown",e=>{cv.setPointerCapture(e.pointerId);lastP=null;tip.classList.add("gone");rub(...pos(e))});
-  cv.addEventListener("pointermove",e=>{if(e.buttons||e.pointerType==="touch")rub(...pos(e))});
-  cv.addEventListener("pointerup",()=>{lastP=null;check()});
-  cv.addEventListener("dblclick",release);
-  function stop(){alive=false;cv.remove();tip.remove()}
-  requestAnimationFrame(draw);
-  smokeRun={stop:()=>{stop();ans.classList.remove("veiled")}}}
 
 /* ================= add to home screen =================
    Android/desktop Chrome: the real install prompt. iPhone: Safari has no prompt, so a short

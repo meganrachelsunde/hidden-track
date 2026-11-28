@@ -179,14 +179,6 @@ body.typing .app{padding-bottom:75vh}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.peek{transform:translateX(0) rotate(32deg)}}
 
-/* ---------- smoke reveal ---------- */
-.smoke{position:absolute;inset:0;width:100%;height:100%;z-index:3;touch-action:none;cursor:grab;border-radius:3px}
-.smoke-tip{white-space:nowrap;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;pointer-events:none;font:500 11px/1 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--bone);
-  padding:10px 14px;border:1px solid rgba(232,228,218,.35);border-radius:999px;background:rgba(11,11,12,.35);animation:tipPulse 2.2s ease-in-out infinite;transition:opacity .4s}
-.smoke-tip.gone{opacity:0}
-@keyframes tipPulse{50%{opacity:.55}}
-#v-ans .reading,#v-ans .links,#v-ans .log{transition:opacity .7s,transform .7s,filter .7s}
-#v-ans.veiled .reading,#v-ans.veiled .links,#v-ans.veiled .log{opacity:0;transform:translateY(10px);filter:blur(6px);pointer-events:none}
 /* ---------- liner readout ---------- */
 .log{display:flex;flex-direction:column;gap:4px;font:400 11.5px/1.45 var(--mono);color:var(--smoke);letter-spacing:.02em}
 .log .vd{color:var(--brass);margin-top:2px}.log .vd b{font-weight:500;text-transform:uppercase;letter-spacing:.12em}
