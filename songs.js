@@ -953,7 +953,7 @@ const CATS={
  "love": {
   "name": "Love",
   "emo": "💘",
-  "color": "#b0605a",
+  "color": "#6e2f2f",
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
@@ -994,7 +994,7 @@ const CATS={
  "career": {
   "name": "Career",
   "emo": "💼",
-  "color": "#c49a4a",
+  "color": "#86662c",
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
@@ -1035,7 +1035,7 @@ const CATS={
  "mystery": {
   "name": "Mysteries",
   "emo": "🔮",
-  "color": "#857f9e",
+  "color": "#3f3b5c",
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
@@ -1074,7 +1074,7 @@ const CATS={
  "future": {
   "name": "My Future",
   "emo": "🌅",
-  "color": "#c7773f",
+  "color": "#8a4e24",
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
@@ -1115,7 +1115,7 @@ const CATS={
  "myself": {
   "name": "Myself",
   "emo": "🪞",
-  "color": "#b8b0a0",
+  "color": "#56614f",
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
@@ -1156,7 +1156,7 @@ const CATS={
  "style": {
   "name": "Style",
   "emo": "👢",
-  "color": "#a86a4f",
+  "color": "#5a3f33",
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
