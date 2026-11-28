@@ -8,6 +8,10 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hidden Track">
 <meta property="og:title" content="Hidden Track">
@@ -174,6 +178,27 @@ body.typing .app{padding-bottom:75vh}
 .links a:hover{border-color:var(--brass);color:var(--brass)}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.peek{transform:translateX(0) rotate(32deg)}}
+
+/* ---------- smoke reveal ---------- */
+.smoke{position:absolute;inset:0;width:100%;height:100%;z-index:3;touch-action:none;cursor:grab;border-radius:3px}
+.smoke-tip{white-space:nowrap;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;pointer-events:none;font:500 11px/1 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--bone);
+  padding:10px 14px;border:1px solid rgba(232,228,218,.35);border-radius:999px;background:rgba(11,11,12,.35);animation:tipPulse 2.2s ease-in-out infinite;transition:opacity .4s}
+.smoke-tip.gone{opacity:0}
+@keyframes tipPulse{50%{opacity:.55}}
+#v-ans .reading,#v-ans .links,#v-ans .log{transition:opacity .7s,transform .7s,filter .7s}
+#v-ans.veiled .reading,#v-ans.veiled .links,#v-ans.veiled .log{opacity:0;transform:translateY(10px);filter:blur(6px);pointer-events:none}
+/* ---------- liner readout ---------- */
+.log{display:flex;flex-direction:column;gap:4px;font:400 11.5px/1.45 var(--mono);color:var(--smoke);letter-spacing:.02em}
+.log .vd{color:var(--brass);margin-top:2px}.log .vd b{font-weight:500;text-transform:uppercase;letter-spacing:.12em}
+/* ---------- add to home screen ---------- */
+.install{appearance:none;background:none;border:0;color:var(--smoke);font:500 11px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;padding:14px 0;cursor:pointer;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line)}
+.install:hover{color:var(--brass)}
+.a2hs{position:fixed;inset:0;z-index:50;background:rgba(5,5,6,.72);display:flex;align-items:flex-end;justify-content:center;padding:16px}
+.a2hs[hidden]{display:none}
+.a2hs .card{width:100%;max-width:420px;background:var(--plinth);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:flex;flex-direction:column;gap:14px}
+.a2hs h3{margin:0;font:800 26px/1 var(--display);text-transform:uppercase}
+.a2hs ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;color:var(--bone)}
+.a2hs .ic{display:inline-block;vertical-align:-3px;width:16px;height:16px}
 </style>
 </head>
 <body>
@@ -241,6 +266,7 @@ Me</b></i></div>
     <h1><span>Needle</span><span class="out">Drop</span></h1>
     <p class="sub">Every question hums at a pitch. The record has been listening the whole time.</p>
     <button class="btn" id="go" type="button">Tune in</button>
+    <button class="install" id="install" type="button">Add to Home Screen</button>
   </section>
 
   <section class="view" id="v-cats" hidden>
@@ -260,12 +286,25 @@ Me</b></i></div>
   <section class="view" id="v-ans" hidden>
     <p class="asked" id="asked"></p>
     <div class="sleevewrap" id="swrap"></div>
+    <div class="log" id="log" aria-live="polite"></div>
     <p class="reading" id="reading"></p>
     <div class="links" id="links"></div>
     <div class="row"><button class="btn ghost" id="again" type="button">New question</button><button class="btn" id="other" type="button">Side B</button></div>
   </section>
 </div>
 
+
+<div class="a2hs" id="a2hs" hidden role="dialog" aria-modal="true" aria-labelledby="a2hsT">
+  <div class="card">
+    <h3 id="a2hsT">Keep it on your phone</h3>
+    <ol>
+      <li>Tap <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 12v8h14v-8"/></svg> <b>Share</b> at the bottom of Safari.</li>
+      <li>Scroll and tap <b>Add to Home Screen</b>.</li>
+      <li>Tap <b>Add</b>. The record lives on your home screen now.</li>
+    </ol>
+    <button class="btn ghost" id="a2hsClose" type="button">Got it</button>
+  </div>
+</div>
 <script src="diag.js"></script>
 <script src="songs.js"></script>
 <script src="dis.js"></script>
