@@ -956,6 +956,7 @@ const CATS={
   "color": "#b0605a",
   "vibe": {
    "qs": [
+    "What is the universe trying to tell me right now?",
     "What does my heart already know that my head hasn't caught up to?",
     "Who do I become when I feel truly safe with someone?",
     "What kind of love am I ready for now?",
@@ -964,6 +965,7 @@ const CATS={
     "Where is love trying to find me right now?"
    ],
    "stems": [
+    "What is the universe trying to tell me about",
     "What does my heart already know about",
     "What is beautiful about",
     "What is quietly growing between",
@@ -972,6 +974,7 @@ const CATS={
   },
   "dis": {
    "qs": [
+    "What is the universe trying to tell me right now?",
     "What would happen if I stopped playing it cool?",
     "Which of my love rules is ready to be broken?",
     "What's the boldest thing I could say to them right now?",
@@ -980,6 +983,7 @@ const CATS={
     "What would the most magnetic version of me do next?"
    ],
    "stems": [
+    "What is the universe trying to tell me about",
     "What's the bold move with",
     "What would happen if I said yes to",
     "What am I secretly hoping for with",
@@ -993,6 +997,7 @@ const CATS={
   "color": "#c49a4a",
   "vibe": {
    "qs": [
+    "What is the universe trying to tell me right now?",
     "What am I naturally great at that I keep overlooking?",
     "What work makes me lose track of time?",
     "What is my next chapter trying to become?",
@@ -1001,6 +1006,7 @@ const CATS={
     "What's the gift hidden in this setback?"
    ],
    "stems": [
+    "What is the universe trying to tell me about",
     "What's my next real move in",
     "What strength am I underusing in",
     "What opportunity is waiting in",
@@ -1009,6 +1015,7 @@ const CATS={
   },
   "dis": {
    "qs": [
+    "What is the universe trying to tell me right now?",
     "What's the wildest idea I'm sitting on?",
     "What would I do if I were three times braver?",
     "Which door have I been too polite to knock on?",
@@ -1017,6 +1024,7 @@ const CATS={
     "If I bet on myself, what's the first move?"
    ],
    "stems": [
+    "What is the universe trying to tell me about",
     "What's the bold play in",
     "What would a fearless version of me do about",
     "What rule could I rewrite in",
@@ -1030,7 +1038,7 @@ const CATS={
   "color": "#857f9e",
   "vibe": {
    "qs": [
-    "What is the universe trying to show me today?",
+    "What is the universe trying to tell me right now?",
     "What pattern in my life is quietly trying to get my attention?",
     "What synchronicity am I supposed to notice?",
     "What is my intuition whispering right now?",
@@ -1038,7 +1046,7 @@ const CATS={
     "What message is hiding in my dreams lately?"
    ],
    "stems": [
-    "What is the universe showing me about",
+    "What is the universe trying to tell me about",
     "What's hiding in plain sight in",
     "What is my intuition saying about",
     "What door is quietly opening in"
@@ -1046,6 +1054,7 @@ const CATS={
   },
   "dis": {
    "qs": [
+    "What is the universe trying to tell me right now?",
     "What would happen if I followed the next sign without overthinking?",
     "What coincidence is actually a clue?",
     "What does my gut know that my brain is arguing with?",
@@ -1054,6 +1063,7 @@ const CATS={
     "What am I being nudged toward right now?"
    ],
    "stems": [
+    "What is the universe trying to tell me about",
     "What's the plot twist in",
     "What clue have I missed in",
     "What is the universe nudging me toward in",
@@ -1067,6 +1077,7 @@ const CATS={
   "color": "#c7773f",
   "vibe": {
    "qs": [
+    "What is the universe trying to tell me right now?",
     "Who am I becoming this year?",
     "What is quietly on its way to me?",
     "What will I be grateful I started now?",
@@ -1075,6 +1086,7 @@ const CATS={
     "What dream is closer than I think?"
    ],
    "stems": [
+    "What is the universe trying to tell me about",
     "What's coming for me in",
     "What should I make room for in",
     "What would my future self whisper about",
@@ -1083,6 +1095,7 @@ const CATS={
   },
   "dis": {
    "qs": [
+    "What is the universe trying to tell me right now?",
     "What would my life look like if I said yes to everything for a month?",
     "Which wild dream deserves a real plan?",
     "What surprise is my future cooking up?",
@@ -1091,6 +1104,7 @@ const CATS={
     "Where will I be dancing a year from now?"
    ],
    "stems": [
+    "What is the universe trying to tell me about",
     "What's the biggest surprise waiting in",
     "What wild idea fits",
     "What would happen if I went all in on",
@@ -1104,6 +1118,7 @@ const CATS={
   "color": "#b8b0a0",
   "vibe": {
    "qs": [
+    "What is the universe trying to tell me right now?",
     "What part of me is asking to be seen?",
     "What do I need more of right now?",
     "What am I proud of that I never say out loud?",
@@ -1112,6 +1127,7 @@ const CATS={
     "What would I tell my younger self about this moment?"
    ],
    "stems": [
+    "What is the universe trying to tell me about",
     "What do I need to hear about",
     "What is quietly shifting in",
     "What am I ready to let go of in",
@@ -1120,6 +1136,7 @@ const CATS={
   },
   "dis": {
    "qs": [
+    "What is the universe trying to tell me right now?",
     "What's my main-character moment this week?",
     "What would I do if no one were watching?",
     "Which of my quirks is secretly my best quality?",
@@ -1128,6 +1145,7 @@ const CATS={
     "What am I ready to stop apologizing for?"
    ],
    "stems": [
+    "What is the universe trying to tell me about",
     "What's my main-character energy in",
     "What would I dare to try in",
     "What's secretly brilliant about",
@@ -1141,6 +1159,7 @@ const CATS={
   "color": "#a86a4f",
   "vibe": {
    "qs": [
+    "What is the universe trying to tell me right now?",
     "What is my style trying to say about who I'm becoming?",
     "What look makes me feel most like myself?",
     "Is it time for a new era?",
@@ -1149,6 +1168,7 @@ const CATS={
     "What detail would make this outfit feel like me?"
    ],
    "stems": [
+    "What is the universe trying to tell me about",
     "What's my look for",
     "What should I wear to",
     "What's my era for",
@@ -1157,6 +1177,7 @@ const CATS={
   },
   "dis": {
    "qs": [
+    "What is the universe trying to tell me right now?",
     "What's the boldest thing I could wear this week?",
     "Which trend should I start instead of follow?",
     "What would my style be if I were a song?",
@@ -1165,6 +1186,7 @@ const CATS={
     "What's my signature move?"
    ],
    "stems": [
+    "What is the universe trying to tell me about",
     "What's the bold look for",
     "What's the statement piece for",
     "What would turn heads at",
