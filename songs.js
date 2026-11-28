@@ -63,7 +63,7 @@ const SONGS=[
 ["Build God, Then We'll Talk", "Panic! at the Disco", "N", "What's being asked of you is impossible. Name the limit.", "They want miracles at minimum wage. Counteroffer."],
 ["High Hopes", "Panic! at the Disco", "Y", "Aim high. It's realistic.", "High hopes are the correct hopes. Go."],
 ["The Downfall of Us All", "A Day to Remember", "N", "This plan has a weak spot. Fix it before you launch.", "This ends badly. Rewrite it."],
-["Until the Day I Die", "Story of the Year", "G", "Commit for the long haul. It's worth it.", "You're married to this idea now. Lean in."],
+["Until the Day I Die", "Story of the Year", "G", "Commit for the long haul. It's worth it.", "You're married to this idea now. Commit."],
 ["King for a Day", "Pierce the Veil", "W", "A big win is coming but it won't last. Bank it.", "King for a day. Rent is due Friday."],
 ["Reinventing Your Exit", "Underoath", "G", "Plan your exit with dignity. Then take it.", "Reinvent your exit. Leave a better review than they deserve."],
 ["Astro Zombies", "Misfits", "W", "Something from the past keeps drifting back. Face it, then let it pass.", "That ghost keeps texting. Block, then think."],
@@ -511,7 +511,7 @@ const SONGS=[
 ["Daisy", "Brand New", "W", "Something here is delicate. Handle it gently.", "Daisy. Don't pull the petals yet. Wait."],
 ["Not the Sun", "Brand New", "N", "It's not the bright thing you thought. Look again.", "Not the sun. Just a lamp."],
 ["Vindicated", "Dashboard Confessional", "Y", "You were right. Trust what you saw.", "Vindicated. Say 'told you so' in your head only."],
-["The Swiss Army Romance", "Dashboard Confessional", "W", "Too many tools, not enough clarity. Wait.", "Swiss army romance. Too many blades."],
+["The Swiss Army Romance", "Dashboard Confessional", "W", "Too many tools, not enough precision. Wait.", "Swiss army romance. Too many blades."],
 ["Again I Go Unnoticed", "Dashboard Confessional", "N", "You're being overlooked. Go where you're seen.", "Unnoticed again. Leave the room."],
 ["Don't Wait", "Dashboard Confessional", "G", "Waiting won't improve this. The moment is now.", "Don't wait. The perfect moment is a myth."],
 ["Ghost of a Good Thing", "Dashboard Confessional", "L", "It was good once. Let the ghost go.", "Ghost of a good thing. Exorcise."],
@@ -548,7 +548,7 @@ const SONGS=[
 ["L.G. FUAD", "Motion City Soundtrack", "L", "Let go. Seriously, let go of it.", "Let go. The song title said it louder."],
 ["Make Out Kids", "Motion City Soundtrack", "Y", "Let it be fun. Not everything needs a five-year plan.", "Make out. Make plans later. Yes."],
 ["This Is for Real", "Motion City Soundtrack", "Y", "This one is real. Treat it that way.", "For real. Not a drill. Yes."],
-["Broken Heart", "Motion City Soundtrack", "L", "It broke. Let it heal on its own time.", "Broken heart. Tape. Ice cream."],
+["Broken Heart", "Motion City Soundtrack", "L", "It broke. Let it mend on its own time.", "Broken heart. Tape. Ice cream."],
 ["Disappear", "Motion City Soundtrack", "N", "Don't vanish on this. Stay and face it.", "Don't disappear. You're not a magician."],
 ["Perfect Teeth", "Motion City Soundtrack", "W", "It looks too perfect. Look closer.", "Perfect teeth. Suspicious. Check for veneers."],
 ["My Favorite Accident", "Motion City Soundtrack", "Y", "This accident might be the best thing that happens to you. Yes.", "Happy accident. Bob Ross would approve."],
@@ -646,7 +646,7 @@ const SONGS=[
 ["When I Get Home, You're So Dead", "Mayday Parade", "N", "Something's coming back to bite. Prepare.", "You're in trouble. Hide."],
 ["Anywhere but Here", "Mayday Parade", "G", "Staying here isn't working. Go somewhere, anywhere.", "Anywhere but here. Even the DMV."],
 ["Even Robots Need Blankets", "Mayday Parade", "Y", "Even the strong ones need comfort. Let yourself have it.", "Even robots need blankets. Grab yours."],
-["Bruised and Scarred", "Mayday Parade", "L", "You're still hurt from this. Let it heal before going back in.", "Bruised. Ice pack. Couch. Wait."],
+["Bruised and Scarred", "Mayday Parade", "L", "You're still hurt from this. Let it close up before going back in.", "Bruised. Ice pack. Couch. Wait."],
 ["Ghosts", "Mayday Parade", "L", "The past keeps showing up. Let it go so it stops visiting.", "Ghosts. Stop leaving the door unlocked."],
 ["Never Quite Free", "Mayday Parade", "W", "You're not fully free of this yet. Finish untangling before you choose.", "Never quite free. Find the last string."],
 ["Piece of Your Heart", "Mayday Parade", "Y", "Give a piece of yourself to this. It's safe.", "Give a piece of your heart. Keep the rest."],
@@ -1008,7 +1008,7 @@ const SONGS=[
 ["Good to You", "Marianas Trench", "Y", "It's good to you. Let it be.", "Good to you. Rare. Keep it."],
 ["Forever Yours", "Grayscale", "Y", "This is the committed answer. Yes.", "Forever yours. Sign the paperwork."],
 ["Boomerang", "The Summer Set", "W", "It keeps coming back. Wait and see if it stays.", "Boomerang. It'll come back. Duck if needed."],
-["Vapor", "5 Seconds of Summer", "N", "It looks solid and it's mostly air. Don't lean on it.", "Vapor. Can't hold it. Pass."],
+["Vapor", "5 Seconds of Summer", "N", "It looks solid and it's mostly air. Don't put weight on it.", "Vapor. Can't hold it. Pass."],
 ["When You Look Me in the Eyes", "Jonas Brothers", "Y", "Look them in the eye. The answer's right there.", "Eye contact says yes."],
 ["Treasure", "Flyleaf", "Y", "Treat this like it's valuable, because it is.", "Treasure. Bury it somewhere safe. Yes."],
 ["Iris", "Goo Goo Dolls", "Y", "You want to be seen. Let them see you.", "Let them see you. All of you."],
@@ -1025,8 +1025,174 @@ const SONGS=[
 ["I Swear This Time I Mean It", "Mayday Parade", "W", "The promise sounds real. Watch whether it's kept.", "They swear. Again. Watch."],
 ["Million Dollar Houses (The Painter)", "Pierce the Veil", "Y", "You'd give it everything. It's worth that.", "Million-dollar house. Paint it. Yes."],
 ["Taxi", "The Maine", "G", "Get in and go. Don't wait for the perfect ride.", "Taxi's here. Get in."],
-["When I'm at Home", "The Maine", "Y", "Home is where this belongs. Yes.", "At home. Sweatpants. Yes."]
+["When I'm at Home", "The Maine", "Y", "Home is where this belongs. Yes.", "At home. Sweatpants. Yes."],
+["So Much Love", "The Rocket Summer", "Y", "There's more love here than you're admitting. Yes.", "There's more love here than you're admitting. Yes."],
+["Mass Pike", "The Get Up Kids", "G", "Hit the pike. Don't look back. Go.", "Hit the pike. Don't look back. Go."],
+["Cavanaugh Park", "Something Corporate", "L", "Leave it at the park. Let it go.", "Leave it at the park. Let it go."],
+["Represent", "The Red Jumpsuit Apparatus", "G", "Stand up for what you came from. Go represent it.", "Represent. Loudly. Wear the jersey."],
+["Step Right Up", "The Red Jumpsuit Apparatus", "N", "They're selling you a show with a hidden price. Don't step up.", "Step right up and get scammed. No."],
+["Still Breathing", "Mayday Parade", "W", "You're still breathing, so it isn't over. Give it time.", "Still breathing. Low bar, but it counts. Wait."],
+["18 and Life", "Skid Row", "N", "One reckless moment can cost a whole life. Not this.", "Put it down. Eighteen and life is not a vibe."],
+["I Remember You", "Skid Row", "Y", "You remember them for a reason. Reach out. Yes.", "Yes. You remember. They probably do too."],
+["Time", "Pink Floyd", "G", "The starting gun already went off and you missed it. Run now.", "Ten years got behind you. Nobody told you when to run. Run."],
+["Just the Way You Are", "Billy Joel", "Y", "Don't change to keep them. They chose this version. Yes.", "Yes. Don't go changing. Not even your hair."],
+["Medicine Ball", "Eminem", "N", "That joke punches down, and so does this plan. No.", "Bad taste is not a strategy. No."],
+["Swing", "Savage", "G", "Swing first. Hesitation is the only miss here.", "Swing. Confidence is half the hit."],
+["Moon", "Austin Giorgio", "Y", "Something old-fashioned and sincere is the right move. Yes.", "Yes. Croon a little. It works."],
+["Faded", "Alan Walker", "W", "The thing you're looking for faded out of view. Look again before you decide.", "Where are you now? Not here. Wait."],
+["Alone", "Marshmello", "W", "Being alone right now is the point. Let it teach you something.", "Alone is a setting, not a sentence. Wait."],
+["Nuvole Bianche", "Ludovico Einaudi", "W", "White clouds move slowly. So should you on this one.", "Breathe. Watch the clouds. Answer later."],
+["Bleed", "Hot Chelle Rae", "L", "You've bled enough for this. Close the wound.", "Stop bleeding for someone with a bandage collection. Let go."],
+["Vex", "aurorawave", "N", "It's vexing you because it's wrong for you. No.", "It vexes you. That's the whole answer. No."],
+["Opiate", "TOOL", "N", "Whatever is numbing you is also running you. Put it down.", "You're being sedated by something with a smile. No."],
+["Vicarious", "TOOL", "N", "You're watching this happen instead of living it. Look away from the screen.", "You're rubbernecking your own life. Stop."],
+["The Pot", "TOOL", "N", "Check your own hands before you point at theirs.", "Pot, meet kettle. You both know."],
+["Schism", "TOOL", "W", "The pieces still fit. They need patience, not force.", "Fault lines take time. So does your apology."],
+["Sober", "TOOL", "N", "You're asking a clear question with a cloudy head. Not tonight.", "Ask again when you've slept and stopped drinking about it."],
+["Lateralus", "TOOL", "G", "Spiral out. Follow the pattern past where it scares you.", "Spiral out. Keep going. Don't text anyone on the way."],
+["Parabola", "TOOL", "Y", "This moment is bigger than the worry around it. Yes.", "Yes. Stop treating your body like a rental."],
+["Aenema", "TOOL", "L", "Let the whole thing wash away. Not all of it deserves saving.", "Flush it. The whole coast if you have to."],
+["Prison Sex", "TOOL", "L", "You're repeating what was done to you. Break the loop.", "Old pattern, new victim. Let it end with you."],
+["Jambi", "TOOL", "W", "Be careful what you wish for. Want it a little longer first.", "You'd trade everything for this? Sleep on it."],
+["Pneuma", "TOOL", "Y", "You're more than the body and the bills. Yes, and remember that.", "Yes. You're a spark, not a spreadsheet."],
+["Fear Inoculum", "TOOL", "L", "Their fear isn't your diagnosis. Stop catching it.", "Quarantine the anxious one. Lovingly. From far away."],
+["Invincible", "TOOL", "W", "You're not twenty anymore, and that's not a loss. Pace it.", "The old warrior needs a nap first."],
+["Eulogy", "TOOL", "N", "They're performing martyrdom for applause. Don't buy a ticket.", "Nobody's carving this one in stone. No."],
+["Undertow", "TOOL", "L", "The pull is strong because you're tired. Swim sideways.", "Stop wading back in. You know about the current."],
+["The Grudge", "TOOL", "L", "You're carrying a stone that's only crushing you. Drop it.", "Saturn's done with this grudge. You should be too."],
+["Right in Two", "TOOL", "N", "Fighting over this splits you both down the middle. No.", "Angels are watching you two argue over a parking spot. No."],
+["Rosetta Stoned", "TOOL", "W", "The message is real, but the messenger is unreliable. Wait.", "You're receiving downloads from a questionable source."],
+["Third Eye", "TOOL", "G", "Look past the surface. You already suspected what's underneath.", "Open the eye. The other two were lying to you."],
+["Sweat", "TOOL", "W", "You're overheating over this. Cool off before you decide.", "Sweating it doesn't make it happen faster."],
+["Disposition", "TOOL", "W", "Stay where you are a moment longer. Watch the weather change.", "Hold position. The storm's not your business yet."],
+["Reflection", "TOOL", "G", "The answer is in the mirror, not in them. Go look.", "The call is coming from inside the house. Look."],
+["Ticks & Leeches", "TOOL", "L", "Someone is feeding on you. Pull them off.", "There's a parasite in your contacts. Block and delete."],
+["The Patient", "TOOL", "W", "Patience is the move. Grit your teeth and wait it out.", "Wait it out. Then wait a little more out of spite."],
+["Descending", "TOOL", "W", "It's slower than you'd like, but it's coming down to meet you.", "The asteroid is on its way. Clear your schedule."],
+["7empest", "TOOL", "N", "The storm they're promising is mostly noise. Don't sign on.", "Fifteen minutes of a liar's weather report. No."],
+["The Humbling River", "Puscifer", "G", "Swallow your pride and cross. The other side is worth it.", "Get humbled. It'll look great on you."],
+["Momma Sed", "Puscifer", "L", "You were warned about this one. Let it go.", "Your momma said. She was right. Bye."],
+["Galileo", "Puscifer", "Y", "You're right even if the room says otherwise. Yes.", "You're right and they'll admit it in four hundred years."],
+["Grand Canyon", "Puscifer", "W", "Some things take a long time to carve. Give this one time.", "It took millennia. You can wait till Friday."],
+["Conditions of My Parole", "Puscifer", "N", "You signed up for limits you resent. Don't renew.", "Your terms of release are getting ridiculous. No."],
+["Apocalyptical", "Puscifer", "L", "The world isn't ending, just this version of it. Release it.", "It's not the apocalypse. It's a Tuesday. Let go."],
+["Bread and Circus", "Puscifer", "N", "They're distracting you from what matters. Don't take the bait.", "They're feeding you snacks so you won't notice. No."],
+["Dig", "Incubus", "Y", "When one of you falls, the other digs. Yes, stay.", "Yes. Bring a shovel and your patience."],
+["I Miss You", "Incubus", "Y", "You miss them because it mattered. Tell them.", "Yes, text them. One message. Not a novel."],
+["Pardon Me", "Incubus", "G", "You're about to combust. Say the thing and walk out.", "Excuse yourself before you set the room on fire."],
+["Megalomaniac", "Incubus", "N", "They want worship, not partnership. No.", "Someone's ego needs its own zip code. No."],
+["Anna Molly", "Incubus", "W", "You're chasing a version of them that may not exist. Slow down.", "You're in love with a sketch. Wait for the photo."],
+["Love Hurts", "Incubus", "Y", "It'll ache and it'll be worth it. Yes.", "Yes, it'll hurt. Bring snacks."],
+["Stellar", "Incubus", "Y", "How you feel around them is the answer. Yes.", "Yes. You glow. Everyone noticed."],
+["Nice to Know You", "Incubus", "L", "The surface version was lovely. You don't need the rest.", "Pleasure meeting you. Truly. Goodbye."],
+["Warning", "Incubus", "G", "Don't wait for life to happen to you. Move now.", "This is your warning. Get up before forty does it for you."],
+["Wish You Were Here", "Incubus", "W", "This moment is good. Let it be good before you plan the next.", "Stay present. Your phone can wait."],
+["Circles", "Incubus", "N", "You've been here before. Same loop, same ending. No.", "You're doing laps. The track goes nowhere."],
+["Echo", "Incubus", "W", "You're hearing your own words back. Let the room go quiet.", "That's an echo, not an answer. Wait."],
+["Aqueous Transmission", "Incubus", "W", "Float. Don't fight the current right now.", "Lie back and drift. The river knows."],
+["Adolescents", "Incubus", "G", "Act on the feeling while it's still young.", "Go be reckless once. Responsibly."],
+["Make Yourself", "Incubus", "G", "Nobody's coming to build you. Start.", "Make yourself. There's no kit in the mail."],
+["Absolution Calling", "Incubus", "Y", "Forgiveness is on the line. Pick up.", "Yes. Take the call. Absolution doesn't leave voicemails."],
+["Beautiful", "10 Years", "Y", "What you're afraid to show is the best part. Yes.", "Yes. Stop hiding the good part."],
+["Wasteland", "10 Years", "L", "You're searching where there's nothing left. Leave.", "It's a wasteland. Quit landscaping it."],
+["Through the Iris", "10 Years", "W", "What you see is filtered by fear. Look again.", "Your lens is smudged. Wipe it and look again."],
+["Fix Me", "10 Years", "N", "Another person can't fix you. Neither can this.", "Nobody's a repair shop. No."],
+["Fade Into", "10 Years", "L", "Let it fade. Not every ending needs a speech.", "Fade out quietly. No announcement."],
+["Actions & Motives", "10 Years", "W", "Watch what they do, not why they say they did it.", "Ignore the speech. Watch the hands."],
+["Shoot It Out", "10 Years", "G", "Have the conversation you keep postponing.", "Settle it. Today. Before lunch."],
+["Burnout", "10 Years", "W", "You're running on fumes. Rest before you answer.", "You're crispy. Recharge first."],
+["Alive", "Adelitas Way", "G", "You're still breathing, and that's the green light. Go.", "You survived worse. Go."],
+["Invincible", "Adelitas Way", "Y", "Back yourself. Yes.", "Yes. You're unbreakable today. Act like it."],
+["Criticize", "Adelitas Way", "N", "They criticize to keep you small. Don't listen.", "Their critique is a confession. No."],
+["Last Stand", "Adelitas Way", "G", "Make the stand. This is the hill.", "Dig in. This is the hill. Bring snacks."],
+["Bloodstream", "Stateless", "W", "It's in your system now. Let it settle before you act.", "It's in your blood. Wait for the fever to break."],
+["This Could Be Anywhere in the World", "Alexisonfire", "G", "You can start over anywhere. Pick somewhere.", "Pack the bag. Anywhere beats here."],
+["Accidents", "Alexisonfire", "N", "You keep calling it an accident. It's a pattern.", "Third \"accident\" this month. No."],
+["Young Cardinals", "Alexisonfire", "G", "Fly. The nest was always temporary.", "Leave the nest. Your feathers are fine."],
+["Rough Hands", "Alexisonfire", "W", "Hard work is coming before the reward. Keep going.", "Calluses first, glory later."],
+["Happiness by the Kilowatt", "Alexisonfire", "W", "You're measuring joy in units. It doesn't work that way.", "You can't buy happiness by the meter. Wait."],
+["We Are the Sound", "Alexisonfire", "Y", "You're louder than you think. Yes.", "Yes. Be the noise."],
+["Time of Dying", "Three Days Grace", "W", "You're in a hard hour, not a hard life. Hold on.", "Hold on. This is a chapter, not the book."],
+["Get Out Alive", "Three Days Grace", "G", "Get out while you still can.", "Exit stage left. Now."],
+["Lost in You", "Three Days Grace", "W", "You've disappeared into them. Find yourself first.", "Where did you go? Come back before you answer."],
+["The High Road", "Three Days Grace", "G", "Take the high road. It's lonelier but cleaner.", "Take the high road. Wave from it."],
+["I Am Machine", "Three Days Grace", "W", "You've gone numb to survive. Thaw slowly.", "You're running on autopilot. Reboot first."],
+["Fallen Angel", "Three Days Grace", "Y", "Falling doesn't disqualify you. Yes.", "Yes. Fallen angels are still angels."],
+["The Diary of Jane", "Breaking Benjamin", "W", "You're trying to read someone who hasn't written it yet. Wait.", "You're reading their diary. It's blank. Wait."],
+["So Cold", "Breaking Benjamin", "L", "They went cold. Stop trying to warm them.", "They're an ice block. Stop hugging it."],
+["Breath", "Breaking Benjamin", "W", "Breathe first. Decide after.", "Inhale. You're about to say something dumb."],
+["Dance with the Devil", "Breaking Benjamin", "N", "You know exactly who you're dancing with. No.", "You know he's the devil. Stop dancing."],
+["Give Me a Sign", "Breaking Benjamin", "W", "The sign hasn't come yet. Don't force it.", "Asking for a sign is a sign. Wait."],
+["Polyamorous", "Breaking Benjamin", "N", "You're sharing someone who isn't sharing back. No.", "You're not the only one. No."],
+["Blow Me Away", "Breaking Benjamin", "G", "Go all in. Don't fight halfway.", "Go big or go home. Don't go home."],
+["Without You", "Breaking Benjamin", "L", "You'll be fine without them. You already are.", "You're fine without them. Look."],
+["Dear Agony", "Breaking Benjamin", "L", "Write the goodbye letter to the pain. Then send it.", "Dear agony, bye."],
+["Red Cold River", "Breaking Benjamin", "W", "The current is cold. Wait for it to settle.", "Don't jump in yet. It's freezing."],
+["Angels Fall", "Breaking Benjamin", "Y", "Even good people break. Forgive it. Yes.", "Yes. Angels fall. Help them up."],
+["The Red", "Chevelle", "W", "You're seeing red. Don't act inside it.", "You're furious. Put the phone down."],
+["Vitamin R (Leading Us Along)", "Chevelle", "N", "They're leading you somewhere you don't want to go. No.", "You're being walked on a leash. No."],
+["Hats Off to the Bull", "Chevelle", "G", "Charge. You've been the matador long enough.", "Be the bull. Charge."],
+["Closure", "Chevelle", "L", "You don't need their permission to close this.", "Closure is a door. Shut it."],
+["I Get It", "Chevelle", "L", "You understand now. That's enough to go.", "You get it. Now get gone."],
+["Well Enough Alone", "Chevelle", "L", "Leave it alone. It's fine as it is.", "Stop poking it. It's fine."],
+["Letter from a Thief", "Chevelle", "N", "They took something and called it a gift. No.", "A thief wrote you a love letter. No."],
+["Change (In the House of Flies)", "Deftones", "W", "You're changing. Let it finish before you decide.", "You're mid-transformation. Don't sign anything."],
+["My Own Summer (Shove It)", "Deftones", "L", "Protect your own light. Shove off what blocks it.", "Shove it. Your summer, your sun."],
+["Be Quiet and Drive (Far Away)", "Deftones", "G", "Get in and drive. Far.", "Be quiet and go. Far away."],
+["Digital Bath", "Deftones", "W", "Something feels electric and dangerous. Be careful.", "Don't take a bath near the toaster. Wait."],
+["Sextape", "Deftones", "Y", "Let the tide take you. Yes.", "Yes. Lights low, phone off."],
+["Minerva", "Deftones", "Y", "You're worth worshipping. Yes.", "Yes. Goddess energy. Act accordingly."],
+["Rocket Skates", "Deftones", "G", "Go fast. Commit.", "Strap in. Rocket skates on."],
+["Diamond Eyes", "Deftones", "Y", "Look at it with clear, hard eyes. Yes.", "Yes. Diamond eyes, no tears."],
+["Passenger", "Deftones", "W", "You're along for the ride. Let someone else steer for now.", "Ride shotgun. Don't touch the radio."],
+["Beauty School", "Deftones", "W", "You're still learning this. That's fine.", "You're in training. No graduation yet."],
+["Cherry Waves", "Deftones", "G", "Wade in. The water's warmer than you think.", "Get in the water. Stop dipping a toe."],
+["Ohms", "Deftones", "W", "The damage is done; the future isn't. Wait and rebuild.", "Ohms: resistance. Wait it out."],
+["Genesis", "Deftones", "G", "Begin again from the beginning.", "Day one. Start over."],
+["It's Been Awhile", "Staind", "W", "It's been a while since you were yourself. Find that first.", "It's been a while. Shower, then decide."],
+["So Far Away", "Staind", "W", "The distance is real but temporary. Wait.", "It's far. Not forever."],
+["Fade", "Staind", "L", "Let it fade. You don't owe it a final scene.", "Fade it out. No encore."],
+["For You", "Staind", "N", "Stop living to satisfy someone who won't be satisfied. No.", "You keep doing it for them. They didn't notice. No."],
+["Epiphany", "Staind", "G", "You saw it clearly for a second. Act on it.", "You had an epiphany. Don't waste it on a nap."],
+["Something to Remind You", "Staind", "L", "You don't need a reminder of what hurt. Let go.", "Throw out the souvenir. Let go."],
+["Mudshovel", "Staind", "L", "You're shoveling mud nobody asked you to move. Stop.", "Put the shovel down. It's their mess."],
+["Fine Again", "Seether", "W", "You'll be fine again. Not yet.", "Not fine yet. Getting there."],
+["Remedy", "Seether", "G", "You already know the remedy. Take it.", "Take the medicine. Stop reading the label."],
+["Truth", "Seether", "Y", "The truth is the answer. Say it.", "Yes. Say the true thing."],
+["Gasoline", "Seether", "N", "You're about to pour fuel on this. Don't.", "Put down the gas can. No."],
+["Country Song", "Seether", "L", "Some heartbreak is just a sad song. Let it play out.", "You're living a country song. Change the station."],
+["Words as Weapons", "Seether", "N", "They're using words as weapons. Don't stand in range.", "They aim with words. Duck."],
+["Careless Whisper", "Seether", "W", "Guilty feet have got no rhythm. Wait.", "You know what you did. Wait."],
+["Tied My Hands", "Seether", "N", "You can't act because they tied your hands. Untie them.", "Your hands are tied by choice. No."],
+["45", "Shinedown", "W", "You're staring down the barrel. Step away first.", "Put it down. Talk later."],
+["Simple Man", "Shinedown", "Y", "Keep it simple. Yes.", "Yes. Simple. No drama."],
+["Sound of Madness", "Shinedown", "N", "You're drowning in someone else's madness. No.", "You're in a madhouse. No."],
+["Devour", "Shinedown", "N", "They'll eat you alive. No.", "They're hungry. You're the snack. No."],
+["Bully", "Shinedown", "G", "Stand up to them. Now.", "Bully alert. Stand up."],
+["Monsters", "Shinedown", "L", "Let go of the monsters you keep feeding.", "Stop feeding the monster."],
+["Planet Zero", "Shinedown", "N", "This world isn't safe for you right now. No.", "Planet zero has no Wi-Fi. No."],
+["If You Only Knew", "Shinedown", "Y", "Tell them how much. Yes.", "Yes. Say it. They don't know."],
+["In the End", "Linkin Park", "L", "You tried so hard. It still doesn't matter. Let go.", "In the end, it doesn't matter. Let go."],
+["Crawling", "Linkin Park", "W", "You're crawling out of something. Keep going.", "Crawl. Slowly. You're getting there."],
+["Faint", "Linkin Park", "Y", "You want to be heard. Make them hear. Yes.", "Yes. Don't turn away. Make them listen."],
+["Breaking the Habit", "Linkin Park", "G", "Break the habit. Today.", "Break it. The habit, not your phone."],
+["What I've Done", "Linkin Park", "G", "Face what you've done. Then move on.", "Own it. Then go."],
+["Leave Out All the Rest", "Linkin Park", "L", "Remember the good. Leave out the rest.", "Keep the highlights. Delete the bloopers."],
+["Papercut", "Linkin Park", "W", "Small cuts add up. Notice them before you decide.", "It's paper cuts. Thousands. Wait."],
+["Points of Authority", "Linkin Park", "N", "You don't owe them authority. No.", "They don't get to grade you. No."],
+["Bleed It Out", "Linkin Park", "G", "Let it out. Fully.", "Bleed it out. Then clean up."],
+["New Divide", "Linkin Park", "W", "There's a gap between you. Wait for a bridge.", "Mind the gap. Wait."],
+["Castle of Glass", "Linkin Park", "W", "You feel fragile. Rest before you move.", "You're glass today. Handle with care."],
+["One More Light", "Linkin Park", "Y", "Every light matters, including yours. Yes.", "Yes. You matter. Text someone."],
+["Iridescent", "Linkin Park", "L", "Let go of the bitterness. Light gets in.", "Let it go. You'll shine more."],
+["Waiting for the End", "Linkin Park", "W", "What's ending is making room. Wait.", "Waiting for the end. It's close."],
+["Lost", "Linkin Park", "W", "You're lost for now. That's not forever.", "You're lost. Stop asking strangers for directions."],
+["The Emptiness Machine", "Linkin Park", "N", "You're feeding a machine that never fills. No.", "That machine runs on you. Unplug it."],
+["Lucky", "Seven Mary Three", "Y", "Luck is on your side this time. Take it. Yes.", "Yes. You got lucky. Don't push it."],
+["Name", "The Goo Goo Dolls", "W", "Nobody's said it out loud yet. Let it stay unnamed a little longer.", "You haven't even named it. Wait."],
+["I Don't Wanna Be Me", "Type O Negative", "G", "You don't have to stay who you were. Change.", "Don't want to be you? Change."]
 ];
+
 const CATS={
  "love": {
   "name": "Love",
@@ -1034,34 +1200,34 @@ const CATS={
   "color": "#b0605a",
   "vibe": {
    "qs": [
-    "Does my crush like me back?",
-    "Should I make it official?",
-    "Is this worth another chance?",
-    "Am I ready to date again?",
-    "Should I say it first?",
-    "Is the spark still there?"
+    "Do I love them, or the version of me I am around them?",
+    "What am I calling patience that is really fear?",
+    "If nothing changed for five years, would I still stay?",
+    "What would I do here if I weren't afraid of being alone?",
+    "Is this a connection or a habit with good lighting?",
+    "What part of this did I already decide and just haven't said out loud?"
    ],
    "stems": [
-    "What does my heart already know about",
-    "What should I say to",
-    "Where is this going with",
-    "What am I not seeing about"
+    "What am I refusing to see about",
+    "What does my body already know about",
+    "What would I tell my best friend about",
+    "What is this really protecting me from in"
    ]
   },
   "dis": {
    "qs": [
-    "Is my ex still watching my stories?",
-    "Should I text him at 2am?",
-    "Is this a situationship in a trench coat?",
-    "Should I accidentally run into my ex at Publix?",
-    "Is he thinking about me or the Roman Empire?",
-    "Is 'wyd' a love language?"
+    "Am I in love, or in a negotiation?",
+    "Who benefits from me staying confused about this?",
+    "Am I being chosen, or just not being let go of?",
+    "What red flag did I repaint because I liked the color?",
+    "If they treated a friend this way, what would I say?",
+    "Am I the one who keeps reopening the door?"
    ],
    "stems": [
-    "What red flag am I calling a vibe in",
-    "What would the group chat say about",
-    "Who's lying to me about",
-    "What am I too proud to admit about"
+    "What lie am I telling myself about",
+    "Who is really writing the rules in",
+    "What would I never accept from anyone else in",
+    "What am I pretending not to notice about"
    ]
   }
  },
@@ -1071,34 +1237,34 @@ const CATS={
   "color": "#c49a4a",
   "vibe": {
    "qs": [
-    "Will I get the job?",
-    "Should I quit?",
-    "Should I ask for the raise?",
-    "Is this idea going to work?",
-    "Should I start my own thing?",
-    "Is it time to switch fields?"
+    "Am I building something, or just staying busy?",
+    "What would I do with this year if failure were free?",
+    "Which of my skills am I hiding because it doesn't fit the title?",
+    "Is this ambition mine, or someone's expectation wearing my clothes?",
+    "What's the smallest move that would change everything?",
+    "Who am I trying to prove wrong, and is it still worth it?"
    ],
    "stems": [
-    "What's my next move with",
-    "What am I underestimating about",
-    "Should I bet on",
-    "What's the hidden track in"
+    "What's the next real move in",
+    "What am I underpricing about",
+    "What would the bold version of me do about",
+    "What is this work trying to teach me about"
    ]
   },
   "dis": {
    "qs": [
-    "Should I reply-all?",
-    "Can this meeting be an email?",
-    "Is my boss scared of me?",
-    "Can I put 'Chief Vibes Officer' on LinkedIn?",
-    "Is it too late to become a dolphin trainer?",
-    "Should I quiet-quit or loud-quit?"
+    "Who's quietly profiting from me staying exactly where I am?",
+    "Am I loyal, or just afraid to leave?",
+    "Is this a calling or a sunk cost?",
+    "Am I being underpaid in money or in respect?",
+    "What would I quit tomorrow if no one were watching?",
+    "Who in this room is taking credit for my thinking?"
    ],
    "stems": [
     "Who's taking credit for",
-    "What's the real tea about",
-    "What will I regret not saying about",
-    "Who's sabotaging"
+    "What's the real reason I'm stuck in",
+    "What am I too proud to admit about",
+    "What would happen if I walked away from"
    ]
   }
  },
@@ -1108,34 +1274,34 @@ const CATS={
   "color": "#857f9e",
   "vibe": {
    "qs": [
-    "Is the universe listening?",
-    "Was it fate or coincidence?",
-    "Is this a sign?",
-    "Why does this keep happening?",
-    "Am I where I'm supposed to be?",
-    "What am I meant to notice today?"
+    "Is the universe answering, or am I finally listening?",
+    "What pattern keeps showing up that I keep calling coincidence?",
+    "What am I supposed to notice today?",
+    "Is this a door or a mirror?",
+    "What would change if I trusted the timing?",
+    "Why does this feel like it's happened before?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
     "What's hiding in plain sight in",
-    "Why do I keep seeing",
-    "What door is opening in"
+    "Why do I keep circling back to",
+    "What door is quietly opening in"
    ]
   },
   "dis": {
    "qs": [
-    "Where do all the hair ties go?",
-    "Why is there always one sock?",
-    "Does my cat respect me?",
-    "Was that déjà vu or a glitch?",
-    "Is my phone listening to me?",
-    "Who ate my leftovers?"
+    "Am I reading signs, or writing them myself?",
+    "Is this fate, or am I just bored?",
+    "What's the most uncomfortable explanation for this?",
+    "What am I calling destiny so I don't have to decide?",
+    "Who keeps showing up at exactly the wrong time, and why?",
+    "Is the glitch in the world, or in me?"
    ],
    "stems": [
     "What's the plot twist in",
-    "Who's behind",
-    "What conspiracy explains",
-    "What am I being gaslit about in"
+    "What am I being gaslit about in",
+    "What's the less magical truth about",
+    "What would a skeptic say about"
    ]
   }
  },
@@ -1145,12 +1311,12 @@ const CATS={
   "color": "#c7773f",
   "vibe": {
    "qs": [
-    "Will this year be better?",
-    "Should I move?",
-    "Am I on the right path?",
-    "Will it work out?",
-    "Is something good coming?",
-    "Should I take the leap?"
+    "Who will I be if I stop waiting for permission?",
+    "What am I building that future me will thank me for?",
+    "What would I regret not trying by this time next year?",
+    "Is the next chapter a place, a person, or a decision?",
+    "What does my future self want me to stop doing?",
+    "Am I ready for the thing I keep asking for?"
    ],
    "stems": [
     "What's coming for me in",
@@ -1161,18 +1327,18 @@ const CATS={
   },
   "dis": {
    "qs": [
-    "Will I ever clear the laundry chair?",
-    "Will I finally use my gym membership?",
-    "Will I be rich or just very well-moisturized?",
-    "Am I becoming a plant lady?",
-    "Will I ever answer my emails?",
-    "Will I peak or plateau?"
+    "Am I planning, or just postponing?",
+    "What am I afraid will happen if it actually works?",
+    "What will I wish I'd said no to?",
+    "Am I waiting for a sign or hiding behind one?",
+    "Which habit is quietly writing my next five years?",
+    "Who's not coming with me, and do I already know it?"
    ],
    "stems": [
-    "What's about to blow up in",
     "What will I regret about",
     "Who's going to flake on",
-    "What's the worst-case soundtrack for"
+    "What's about to fall apart in",
+    "What am I lying to myself about in"
    ]
   }
  },
@@ -1182,12 +1348,12 @@ const CATS={
   "color": "#b8b0a0",
   "vibe": {
    "qs": [
-    "Am I doing enough?",
-    "Should I trust my gut?",
-    "Am I too much?",
-    "What do I need right now?",
-    "Am I being hard on myself?",
-    "Is it time to let this go?"
+    "What am I carrying that was never mine?",
+    "Which version of me is asking this question?",
+    "What do I need that I keep calling a want?",
+    "What would I forgive myself for today?",
+    "When did I last feel like myself, and what was different?",
+    "What am I protecting by staying confused?"
    ],
    "stems": [
     "What secret am I keeping from myself about",
@@ -1198,18 +1364,18 @@ const CATS={
   },
   "dis": {
    "qs": [
-    "Am I the problem?",
-    "Am I the main character?",
-    "Is this a personality or a caffeine dependency?",
-    "Am I a morning person or lying?",
-    "Is my screen time a cry for help?",
-    "Am I the toxic friend?"
+    "Am I the problem, or just the easiest one to blame?",
+    "What's my villain origin story, and am I still writing it?",
+    "Who taught me to apologize for this?",
+    "What do I keep doing that I'd judge in anyone else?",
+    "Am I tired, or am I bored of my own excuses?",
+    "What would I stop tolerating if I respected myself more?"
    ],
    "stems": [
     "What am I too proud to admit about",
-    "What's my villain origin story with",
     "What lie am I telling about",
-    "Who am I kidding about"
+    "Who am I kidding about",
+    "What would I call out in anyone else about"
    ]
   }
  },
@@ -1219,34 +1385,34 @@ const CATS={
   "color": "#a86a4f",
   "vibe": {
    "qs": [
-    "Should I cut my hair?",
-    "Should I wear the bold outfit?",
-    "Is this look working?",
-    "Should I buy it?",
-    "Should I dye it?",
-    "Is it time for a new look?"
+    "What is my style trying to say that I'm not?",
+    "Am I dressing for who I am or who I used to be?",
+    "What would I wear if no one could comment?",
+    "Is it time for a new era?",
+    "What look makes me feel most like myself?",
+    "Should I let people see me differently?"
    ],
    "stems": [
-    "What should I wear to",
     "What's my look for",
-    "Should I change",
-    "What's my era for"
+    "What should I wear to",
+    "What's my era for",
+    "What does my style say about"
    ]
   },
   "dis": {
    "qs": [
-    "Can I pull off a cowboy hat?",
-    "Is the claw clip still in?",
-    "Are black sweatpants formalwear?",
-    "Should I get bangs at midnight?",
-    "Is eyeliner a personality?",
-    "Should I return it or own it?"
+    "Am I dressing for myself or for an audience?",
+    "Who am I still trying to impress with this look?",
+    "Is this a style or a disguise?",
+    "What am I hiding under the oversized hoodie?",
+    "Is my closet a museum of people I'm not anymore?",
+    "Am I one haircut away from a breakthrough or a breakdown?"
    ],
    "stems": [
     "Who's judging my",
     "What would my ex say about",
     "What's the fashion crime in",
-    "Who's copying my"
+    "What am I hiding with"
    ]
   }
  }
