@@ -1,7 +1,7 @@
 /* Hidden Track catalog.
    SONGS: one shared pool; any song can answer any category.
    [title, artist, verdict (Y=Yes N=No W=Not yet G=Go L=Let it go), straight reading, petty reading]
-   CATS: categories only carry their questions. */
+   CATS: categories carry their own questions — full questions (qs) and openers (stems) for each mode: vibe = Side A, dis = Dis Track. */
 const SONGS=[
 ["Basket Case", "Green Day", "W", "You're reading too much into one moment. Sleep on it before you react.", "You're spiraling. Hydrate, then reassess."],
 ["Good Riddance (Time of Your Life)", "Green Day", "L", "This was a chapter. Thank it and turn the page.", "Unsentimental send-off. Wave from a safe distance."],
@@ -1028,22 +1028,226 @@ const SONGS=[
 ["When I'm at Home", "The Maine", "Y", "Home is where this belongs. Yes.", "At home. Sweatpants. Yes."]
 ];
 const CATS={
- love:{name:"Love",emo:"💘",color:"#b0605a",
-  qs:["Does my crush like me back?","Is this a situationship?","Is my ex still into me?","Should I make it official?"],
-  fun:["Should I text him at 2am?","Is “wyd” a love language?","Is he thinking about me or the Roman Empire?","Should I accidentally run into my ex at Publix?"]},
- career:{name:"Career",emo:"💼",color:"#c49a4a",
-  qs:["Will I get the job?","Should I quit?","Should I ask for a raise?","Is this idea going to work?"],
-  fun:["Can I put “Chief Vibes Officer” on LinkedIn?","Should I reply-all?","Is it too late to become a dolphin trainer?","Can this meeting be an email?"]},
- mystery:{name:"Mysteries",emo:"🔮",color:"#857f9e",
-  qs:["Is the universe listening?","Was it fate or coincidence?","Is this a sign?","Why does this keep happening?"],
-  fun:["Where do all the hair ties go?","Why is there always one sock?","Does my cat respect me?","Was that déjà vu or a glitch?"]},
- future:{name:"My Future",emo:"🌅",color:"#c7773f",
-  qs:["Will this year be better?","Should I move?","Am I on the right path?","Will it work out?"],
-  fun:["Will I ever clear the laundry chair?","Am I becoming a plant lady?","Will I finally use my gym membership?","Will I be rich or just very well-moisturized?"]},
- myself:{name:"Myself",emo:"🪞",color:"#b8b0a0",
-  qs:["Am I doing enough?","Am I too much?","Should I trust my gut?","Am I the problem?"],
-  fun:["Am I the main character?","Is this a personality or a caffeine dependency?","Am I a morning person or lying?","Is my screen time a cry for help?"]},
- style:{name:"Style",emo:"👢",color:"#a86a4f",
-  qs:["Should I cut my hair?","Should I wear the bold outfit?","Is this look working?","Should I buy it?"],
-  fun:["Can I pull off a cowboy hat?","Is the claw clip still in?","Are sweatpants formalwear if they're black?","Should I get bangs at midnight?"]}
+ "love": {
+  "name": "Love",
+  "emo": "💘",
+  "color": "#b0605a",
+  "vibe": {
+   "qs": [
+    "Does my crush like me back?",
+    "Should I make it official?",
+    "Is this worth another chance?",
+    "Am I ready to date again?",
+    "Should I say it first?",
+    "Is the spark still there?"
+   ],
+   "stems": [
+    "What does my heart already know about",
+    "What should I say to",
+    "Where is this going with",
+    "What am I not seeing about"
+   ]
+  },
+  "dis": {
+   "qs": [
+    "Is my ex still watching my stories?",
+    "Should I text him at 2am?",
+    "Is this a situationship in a trench coat?",
+    "Should I accidentally run into my ex at Publix?",
+    "Is he thinking about me or the Roman Empire?",
+    "Is 'wyd' a love language?"
+   ],
+   "stems": [
+    "What red flag am I calling a vibe in",
+    "What would the group chat say about",
+    "Who's lying to me about",
+    "What am I too proud to admit about"
+   ]
+  }
+ },
+ "career": {
+  "name": "Career",
+  "emo": "💼",
+  "color": "#c49a4a",
+  "vibe": {
+   "qs": [
+    "Will I get the job?",
+    "Should I quit?",
+    "Should I ask for the raise?",
+    "Is this idea going to work?",
+    "Should I start my own thing?",
+    "Is it time to switch fields?"
+   ],
+   "stems": [
+    "What's my next move with",
+    "What am I underestimating about",
+    "Should I bet on",
+    "What's the hidden track in"
+   ]
+  },
+  "dis": {
+   "qs": [
+    "Should I reply-all?",
+    "Can this meeting be an email?",
+    "Is my boss scared of me?",
+    "Can I put 'Chief Vibes Officer' on LinkedIn?",
+    "Is it too late to become a dolphin trainer?",
+    "Should I quiet-quit or loud-quit?"
+   ],
+   "stems": [
+    "Who's taking credit for",
+    "What's the real tea about",
+    "What will I regret not saying about",
+    "Who's sabotaging"
+   ]
+  }
+ },
+ "mystery": {
+  "name": "Mysteries",
+  "emo": "🔮",
+  "color": "#857f9e",
+  "vibe": {
+   "qs": [
+    "Is the universe listening?",
+    "Was it fate or coincidence?",
+    "Is this a sign?",
+    "Why does this keep happening?",
+    "Am I where I'm supposed to be?",
+    "What am I meant to notice today?"
+   ],
+   "stems": [
+    "What is the universe trying to tell me about",
+    "What's hiding in plain sight in",
+    "Why do I keep seeing",
+    "What door is opening in"
+   ]
+  },
+  "dis": {
+   "qs": [
+    "Where do all the hair ties go?",
+    "Why is there always one sock?",
+    "Does my cat respect me?",
+    "Was that déjà vu or a glitch?",
+    "Is my phone listening to me?",
+    "Who ate my leftovers?"
+   ],
+   "stems": [
+    "What's the plot twist in",
+    "Who's behind",
+    "What conspiracy explains",
+    "What am I being gaslit about in"
+   ]
+  }
+ },
+ "future": {
+  "name": "My Future",
+  "emo": "🌅",
+  "color": "#c7773f",
+  "vibe": {
+   "qs": [
+    "Will this year be better?",
+    "Should I move?",
+    "Am I on the right path?",
+    "Will it work out?",
+    "Is something good coming?",
+    "Should I take the leap?"
+   ],
+   "stems": [
+    "What's coming for me in",
+    "What should I prepare for in",
+    "What would my future self whisper about",
+    "Where will I be with"
+   ]
+  },
+  "dis": {
+   "qs": [
+    "Will I ever clear the laundry chair?",
+    "Will I finally use my gym membership?",
+    "Will I be rich or just very well-moisturized?",
+    "Am I becoming a plant lady?",
+    "Will I ever answer my emails?",
+    "Will I peak or plateau?"
+   ],
+   "stems": [
+    "What's about to blow up in",
+    "What will I regret about",
+    "Who's going to flake on",
+    "What's the worst-case soundtrack for"
+   ]
+  }
+ },
+ "myself": {
+  "name": "Myself",
+  "emo": "🪞",
+  "color": "#b8b0a0",
+  "vibe": {
+   "qs": [
+    "Am I doing enough?",
+    "Should I trust my gut?",
+    "Am I too much?",
+    "What do I need right now?",
+    "Am I being hard on myself?",
+    "Is it time to let this go?"
+   ],
+   "stems": [
+    "What secret am I keeping from myself about",
+    "What's quietly shifting in",
+    "What do I need to hear about",
+    "What am I ready to drop about"
+   ]
+  },
+  "dis": {
+   "qs": [
+    "Am I the problem?",
+    "Am I the main character?",
+    "Is this a personality or a caffeine dependency?",
+    "Am I a morning person or lying?",
+    "Is my screen time a cry for help?",
+    "Am I the toxic friend?"
+   ],
+   "stems": [
+    "What am I too proud to admit about",
+    "What's my villain origin story with",
+    "What lie am I telling about",
+    "Who am I kidding about"
+   ]
+  }
+ },
+ "style": {
+  "name": "Style",
+  "emo": "👢",
+  "color": "#a86a4f",
+  "vibe": {
+   "qs": [
+    "Should I cut my hair?",
+    "Should I wear the bold outfit?",
+    "Is this look working?",
+    "Should I buy it?",
+    "Should I dye it?",
+    "Is it time for a new look?"
+   ],
+   "stems": [
+    "What should I wear to",
+    "What's my look for",
+    "Should I change",
+    "What's my era for"
+   ]
+  },
+  "dis": {
+   "qs": [
+    "Can I pull off a cowboy hat?",
+    "Is the claw clip still in?",
+    "Are black sweatpants formalwear?",
+    "Should I get bangs at midnight?",
+    "Is eyeliner a personality?",
+    "Should I return it or own it?"
+   ],
+   "stems": [
+    "Who's judging my",
+    "What would my ex say about",
+    "What's the fashion crime in",
+    "Who's copying my"
+   ]
+  }
+ }
 };

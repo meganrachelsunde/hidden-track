@@ -116,20 +116,22 @@ $("grid").innerHTML=["A","B"].map(S=>`<div class="side"><span>SIDE ${S}</span><s
   return `<button class="trk" style="--c:${CATS[k].color}" data-k="${k}" type="button"><span class="no">${no}</span><span class="nm">${CATS[k].name}</span><span class="ct">${SONGS.length} tracks<b></b></span></button>`}).join("")).join("");
 $("grid").onclick=e=>{const b=e.target.closest(".trk");if(b)pick(b.dataset.k)};
 
-/* question openers: tap one, finish it in your own words */
-const STEMS={"vibe": ["What is the universe trying to tell me about", "What's hiding in plain sight about", "What am I about to find out about", "What's the hidden track in", "What would my future self whisper about", "What secret am I keeping from myself about", "What's quietly shifting in", "What door is opening in"], "dis": ["What is the universe trying to tell me about", "What's the real tea about", "Who's not telling me the truth about", "What's the plot twist in", "What am I too proud to admit about", "What red flag am I calling a vibe in", "What would the group chat say about", "What will I regret not saying about"]};
-const SUBJ={love:"love",career:"my work",mystery:"the signs I keep seeing",future:"what's coming",myself:"myself",style:"how I show up"};
-const stems=()=>petty?STEMS.dis:STEMS.vibe;
-function renderQs(){const v=$("qin").value.trim().toLowerCase();const list=stems().filter(q=>!v||q.toLowerCase().startsWith(v));
-  $("qs").innerHTML=`<div class="qs-cap">Start with</div>`+list.map((q,i)=>`<button class="q" type="button" role="option" data-s="${q}"><span>${String(i+1).padStart(2,"0")}</span>${q} …</button>`).join("");return list.length}
-function syncDrop(){const t=$("qin"),v=t.value.trim().toLowerCase(),focused=document.activeElement===t;
-  const startedStem=stems().some(q=>v.startsWith(q.toLowerCase()));const n=(focused||!v)&&!startedStem?renderQs():0;$("field").classList.toggle("open",n>0)}
-function autoQ(){const st=stems();return st[Math.floor(Math.random()*st.length)]+" "+SUBJ[ck]+"?"}
+/* questions: each category carries full questions (tap to ask) and openers (tap, then finish it yourself) */
+const mq=()=>cat?cat[petty?"dis":"vibe"]:{qs:[],stems:[]};
+const esc=x=>x.replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
+function renderQs(){const v=$("qin").value.trim().toLowerCase(),m=mq(),f=x=>!v||x.toLowerCase().startsWith(v);
+  const qs=m.qs.filter(f),st=m.stems.filter(f);let n=0,h="";
+  if(qs.length)h+=`<div class="qs-cap">Ask</div>`+qs.map(q=>`<button class="q" type="button" role="option" data-q="${esc(q)}"><span>${String(++n).padStart(2,"0")}</span>${esc(q)}</button>`).join("");
+  if(st.length)h+=`<div class="qs-cap">Or start with</div>`+st.map(q=>`<button class="q" type="button" role="option" data-s="${esc(q)}"><span>${String(++n).padStart(2,"0")}</span>${esc(q)} …</button>`).join("");
+  $("qs").innerHTML=h;return n}
+function syncDrop(){const t=$("qin"),v=t.value.trim().toLowerCase(),focused=document.activeElement===t,m=mq();
+  const started=m.stems.some(q=>v.startsWith(q.toLowerCase()))||m.qs.some(q=>v===q.toLowerCase());const n=(focused||!v)&&!started?renderQs():0;$("field").classList.toggle("open",n>0)}
+function autoQ(){const q=mq().qs;return q[Math.floor(Math.random()*q.length)]}
 function pick(k){ck=k;cat=CATS[k];const i=ORDER.indexOf(k),S=sideOf(k);$("askEye").textContent=trackNo(k)+" · "+cat.name;
   setLabel(["PRESS","ME"],cat.color,S,cat.name.toUpperCase());setQ("");show("ask");syncDrop()}
 function setQ(v){$("qin").value=v;$("qin").dispatchEvent(new Event("input"))}
 $("qs").addEventListener("pointerdown",e=>{if(e.target.closest(".q"))e.preventDefault()});
-$("qs").onclick=e=>{const b=e.target.closest(".q");if(!b)return;const v=b.dataset.s+" ";setQ(v);const t=$("qin");t.focus();try{t.setSelectionRange(v.length,v.length)}catch(_){}syncDrop()};
+$("qs").onclick=e=>{const b=e.target.closest(".q");if(!b)return;if(b.dataset.q){setQ(b.dataset.q);$("field").classList.remove("open");spin();return}const v=b.dataset.s+" ";setQ(v);const t=$("qin");t.focus();try{t.setSelectionRange(v.length,v.length)}catch(_){}syncDrop()};
 function vvh(){const h=(window.visualViewport&&visualViewport.height)||innerHeight;document.documentElement.style.setProperty("--vvh",h+"px")}
 vvh();if(window.visualViewport)visualViewport.addEventListener("resize",vvh);addEventListener("resize",vvh);
 function lift(){const top=$("field").getBoundingClientRect().top+scrollY-14;scrollTo({top,behavior:"smooth"})}
