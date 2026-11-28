@@ -321,14 +321,9 @@ sizeAll();requestAnimationFrame(raf);setTimeout(()=>frame(performance.now()),0);
 
 /* ================= liner notes: the record talks a little =================
    A short readout above the reading. Playful, a little nosy, never the same twice in a row. */
-const LOGA=["needle down. the record cleared its throat.","pitch match at {hz} Hz. suspiciously close.","cross-checked {n} sleeves. one of them blinked.","drift {c}¢. close enough for fate.","the record listened twice. it's sure.","the B-side had notes. we kept the good ones.","dust in the groove. we left it. it's honest.","signal found under a lot of overthinking.","your question hummed in a minor key. noted.","checked the hidden track. it was already awake."];
-const LOGB={A:["filed under: things you already knew.","the record says it gently. once.","tone: sincere. mostly.","side A is being nice about it. for now."],
-  D:["filed under: receipts.","petty level {p}/5. the record is not sorry.","side A was too polite. here's the other take.","tone: unbothered. slightly smug."]};
-let lastLog=-1;
-function liner(s,bd,isDis){const el=$("log");if(!el)return;const h=hash(s[0]+lastQ);let i=h%LOGA.length;if(i===lastLog)i=(i+1)%LOGA.length;lastLog=i;
-  const fill=t=>t.replace("{hz}",(qHz(lastQ)).toFixed(1)).replace("{n}",(SONGS.length+DIS.length).toLocaleString()).replace("{c}",Math.round(bd||0)).replace("{p}",1+h%5);
-  const pool=LOGB[isDis?"D":"A"],sure=Math.max(61,Math.min(99,Math.round(99-(bd||0)/6-(h>>>9)%23)));
-  el.innerHTML=[fill(LOGA[i]),fill(pool[(h>>>5)%pool.length])].map(t=>`<span>› ${t}</span>`).join("")+
+function liner(s,bd,isDis){const el=$("log");if(!el)return;const h=hash(s[0]+lastQ);
+  const sure=Math.max(61,Math.min(99,Math.round(99-(bd||0)/6-(h>>>9)%23)));
+  el.innerHTML=`<span>› question ${fmt(qHz(lastQ))} · song ${fmt(sHz(s))} · drift ${Math.round(bd||0)}¢</span>`+
     `<span class="vd">verdict: <b>${VERD[s[2]]||"?"}</b> · certainty ${sure}%</span>`}
 
 /* ================= add to home screen =================
