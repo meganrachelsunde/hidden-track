@@ -14,7 +14,6 @@ const DIS=[
 ["Silver Bullet", "Hawthorne Heights", "G", "You get one clean shot. Stop polishing it and fire."],
 ["Belt", "Say Anything", "N", "You're tightening the belt for someone who keeps eating your share. No."],
 ["Hate Everyone", "Say Anything", "N", "Say yes and you'll hate everyone involved by Thursday, especially you. No."],
-["Chelsea", "The Summer Set", "Y", "Say the name out loud. You already know it's yes."],
 ["Walls", "Emery", "N", "They built walls and handed you a ladder. That's a chore, not a chance. No."],
 ["The Good Left Undone", "Rise Against", "N", "The good they promised stays undone. That's the pattern. No."],
 ["Motion Sickness", "Neck Deep", "N", "Every time you get close you feel sick. That's information. No."],
