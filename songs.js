@@ -957,37 +957,36 @@ const CATS={
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "Is this a crush, or did I skip lunch?",
-    "Do I like them, or do I like who I am around them?",
-    "Would we survive a four-hour flight delay together?",
-    "Should I text first, or let the silence do its job?",
-    "What song plays in their head when I walk in?",
-    "Am I in love, or just unusually well rested?"
+    "What do I fall for every single time, and why?",
+    "What would my love life look like as an album cover?",
+    "Which of my standards is really a fear in a nice outfit?",
+    "What am I pretending not to notice about them?",
+    "What does being chosen actually feel like to me?",
+    "Who am I when nobody's keeping score?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "Should I make the first move on",
-    "What's the soundtrack to me and",
-    "Would it be weird to tell",
-    "Is it time to finally"
+    "What's really going on between me and",
+    "What am I not saying to",
+    "What would happen if I trusted",
+    "What's the hidden track in my thing with"
    ]
   },
   "dis": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "Should I reply now, or in a dignified three to five business days?",
-    "Am I flirting, or is that just my customer service voice?",
-    "Is my ex listening to sad songs right now?",
-    "Would they survive one holiday with my family?",
-    "If I play hard to get, will anyone actually chase?",
-    "Have they noticed that I noticed?"
+    "Which red flag have I been calling a personality?",
+    "Who's texting first, and should it be me?",
+    "Am I the plot or the side quest?",
+    "What is my most unhinged romantic instinct trying to say?",
+    "What would they never guess I'm thinking?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "Should I bring up",
-    "Is it too soon to tell",
-    "Am I overthinking the text from",
-    "What would happen if I stopped chasing"
+    "Is it worth the drama with",
+    "What does my gut know about",
+    "Who has the upper hand with",
+    "What's the real reason I keep thinking about"
    ]
   }
  },
@@ -998,37 +997,37 @@ const CATS={
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "Should I ask for the raise before lunch or after?",
-    "Is my side hustle about to become my only hustle?",
-    "What would I do all day if money were just a rumor?",
-    "Am I bored, or am I ready?",
-    "Would my idea survive a pitch to a tired stranger?",
-    "Should I say yes to the thing that scares me a normal amount?"
+    "What am I good at that I keep treating like a party trick?",
+    "What problem would I happily solve for free?",
+    "Which idea keeps following me home?",
+    "What would I try next if nobody was grading it?",
+    "What is my work trying to turn into?",
+    "Who would I be if I charged what I'm worth?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "Should I quit",
-    "Is it time to pitch",
-    "Should I say yes to",
-    "What happens if I email"
+    "What's the smartest next move with",
+    "What am I underpricing in",
+    "Who should I be talking to about",
+    "What's the hidden opportunity in"
    ]
   },
   "dis": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "Can I reply-all with a straight face?",
-    "Should I quit dramatically, or just very efficiently?",
-    "Is my boss a little afraid of me?",
-    "Would anyone notice if Friday became my day off forever?",
-    "Is this meeting legally a nap?",
-    "Should I start a company out of pure spite?"
+    "Is this a job or a hostage situation with benefits?",
+    "What idea would I regret not shipping?",
+    "Is my side project secretly the main project?",
+    "What would I build out of pure spite and good taste?",
+    "Which meeting could have been a song?",
+    "What happens if I send the bold email?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "Should I tell my boss about",
-    "Is it a power move to",
-    "How much should I really ask for",
-    "What if I stopped pretending to care about"
+    "What's the power move with",
+    "What's my leverage in",
+    "What am I too polite about in",
+    "What would the fearless version of me do with"
    ]
   }
  },
@@ -1039,37 +1038,37 @@ const CATS={
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "Was that déjà vu, or am I just repeating myself?",
-    "Is the number I keep seeing a sign or a receipt?",
-    "Why does this one song keep finding me?",
-    "Was that dream a message, or was it the cheese?",
-    "Is the person I keep running into a coincidence?",
-    "What do strangers assume about me in the grocery line?"
+    "What keeps showing up in my life on repeat, and why?",
+    "Which coincidence can't I stop thinking about?",
+    "What did my last dream want me to know?",
+    "What is hiding in plain sight right now?",
+    "What question am I really asking?",
+    "What is the song stuck in my head trying to say?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "Is it a sign that",
-    "Why do I keep seeing",
-    "What did it mean when",
-    "Why do I keep dreaming about"
+    "What's the hidden meaning behind",
+    "Why do I keep running into",
+    "What's the secret in",
+    "What is the sign in"
    ]
   },
   "dis": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "Does my cat know something I don't?",
-    "Who's talking about me right now, and are they being accurate?",
-    "Is Mercury in retrograde, or is it just me?",
-    "Is my phone listening, and does it judge me?",
-    "Who in the group chat is taking screenshots?",
-    "Did I leave the stove on, cosmically speaking?"
+    "Is it fate, or am I just refreshing the page?",
+    "Who's thinking about me right now?",
+    "What does everyone know except me?",
+    "Is this a sign, or am I being dramatic?",
+    "What would my phone say about me if it could talk?",
+    "What's the real story behind the vibe shift?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "Who's secretly behind",
-    "What does everyone know about",
+    "What's really going on with",
+    "Who knows the truth about",
     "Is it a coincidence that",
-    "Who started the rumor about"
+    "What am I missing about"
    ]
   }
  },
@@ -1080,37 +1079,37 @@ const CATS={
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "Is something good about to happen on an otherwise boring Tuesday?",
-    "Should I book the trip before I talk myself out of it?",
-    "Will I meet someone important somewhere very unglamorous?",
-    "Will future me send a thank-you note?",
-    "Is it time to move, or just rearrange the furniture?",
-    "Will I be glad I did this, or just glad it's over?"
+    "What is quietly lining up for me?",
+    "What will I thank myself for a year from now?",
+    "What does my best ordinary day look like?",
+    "Which door is about to open?",
+    "What am I ready to let get easier?",
+    "Where would I be if I trusted my timing?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "Will it work out with",
-    "Is this the year I finally",
-    "Should I say yes to",
-    "What happens next with"
+    "What's waiting for me in",
+    "How will it turn out with",
+    "What should I say yes to in",
+    "What's next for"
    ]
   },
   "dis": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "Will my success mildly inconvenience my enemies?",
-    "Should I make the impulsive decision before the sensible one shows up?",
-    "Is this the year I become insufferable in a good way?",
-    "Am I about to do something my mother hears about secondhand?",
-    "Will I peak, and will anyone be there to see it?",
-    "If I vanish for a week, do I come back better?"
+    "What plot twist is coming for me?",
+    "What's my main-character move this month?",
+    "Who's going to be shocked by what I do next?",
+    "What will I be smug about next year?",
+    "Which chapter am I about to skip ahead to?",
+    "What am I one decision away from?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "Should I just go ahead and",
-    "Will anyone stop me if I",
-    "Who will be surprised when I",
-    "How big should I go on"
+    "What's the twist with",
+    "What happens if I go all in on",
+    "Who will be surprised by",
+    "What's the shortcut to"
    ]
   }
  },
@@ -1121,37 +1120,37 @@ const CATS={
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "Am I tired, or do I need a new hobby?",
-    "Do I actually like this, or did I just commit to liking it?",
-    "Am I an acquired taste?",
-    "What's the most interesting thing about me that nobody asks about?",
-    "Should I trust my gut, or did it just want fries?",
-    "What would a stranger guess I do for fun?"
+    "What part of me is asking for more airtime?",
+    "What do I do when I think no one's watching?",
+    "What is my mood actually about today?",
+    "What would I hear if I listened to myself like a friend?",
+    "Which version of me is running the show right now?",
+    "What am I proud of that I never say out loud?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "Why do I secretly love",
-    "Should I stop",
-    "Am I the kind of person who",
-    "What does it say about me that I"
+    "What does my mood know about",
+    "Why do I keep",
+    "What part of me wants",
+    "What's beautiful about how I"
    ]
   },
   "dis": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "Am I mysterious, or just bad at texting back?",
-    "Is my confidence earned, or just well lit?",
-    "Am I the problem, or just early?",
-    "Would I be friends with me?",
-    "Am I too much, or is everyone else not enough?",
-    "Should I stop apologizing to furniture?"
+    "What's my villain origin story, and is it any good?",
+    "What am I overthinking for sport?",
+    "Which of my habits deserves a standing ovation?",
+    "What's my most underrated trait?",
+    "What would my inner critic say if it got fired?",
+    "What would I do with a full tank of nerve?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "Should I stop apologizing for",
-    "Is it normal that I",
-    "Who gave me permission to",
-    "Am I right about"
+    "What's the real reason I",
+    "What would happen if I stopped",
+    "What's my secret talent for",
+    "What am I too hard on myself about"
    ]
   }
  },
@@ -1162,37 +1161,37 @@ const CATS={
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "Should I get the haircut?",
-    "Is this outfit brave, or just a lot?",
-    "Does this color like me back?",
-    "Should I wear the thing I've been saving for a special occasion?",
-    "Am I one jacket away from a new personality?",
-    "Do my shoes match my ambitions?"
+    "What is my style saying before I speak?",
+    "What would I wear if I dressed for my next chapter?",
+    "What color is my mood today?",
+    "What does my wardrobe know about me?",
+    "Which version of me should get dressed today?",
+    "What signature thing am I ready to own?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "Should I wear",
-    "Is it time to retire",
-    "Can I pull off",
-    "What should I wear to"
+    "What's the vibe for",
+    "What should I wear to",
+    "What does my look say about",
+    "What's the energy for"
    ]
   },
   "dis": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "Can I overdress for the grocery store?",
-    "Should I dress like I already won?",
-    "Can I wear sunglasses indoors without explaining myself?",
-    "Will anyone notice it's the same black shirt?",
-    "Should I dress for revenge or for comfort?",
-    "Is this a look, or a cry for attention, and does it matter?"
+    "Is eyeliner a personality?",
+    "What would my outfit say in a fight?",
+    "Am I dressing for the job or the music video?",
+    "What's my aesthetic's evil twin?",
+    "What would get me stopped on the street today?",
+    "Which trend am I secretly into?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
     "Am I overdressed for",
-    "Can I get away with wearing",
-    "Is it too much to wear",
-    "Should I show up to"
+    "What's the bold look for",
+    "What's the dramatic choice for",
+    "Should I go full send on"
    ]
   }
  }
