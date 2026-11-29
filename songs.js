@@ -957,37 +957,36 @@ const CATS={
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "What does my heart already know that my head hasn't caught up to?",
-    "Who do I become when I feel truly safe with someone?",
-    "What kind of love am I ready for now?",
-    "What is this connection here to teach me?",
-    "What would it look like to let myself be adored?",
-    "Where is love trying to find me right now?"
+    "What do I fall for every single time, and why?",
+    "What would my love life look like as an album cover?",
+    "Which of my standards is really a fear in a nice outfit?",
+    "What am I pretending not to notice about them?",
+    "What does being chosen actually feel like to me?",
+    "Who am I when nobody's keeping score?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "What does my heart already know about",
-    "What is beautiful about",
-    "What is quietly growing between",
-    "What am I ready to receive in"
+    "What's really going on between me and",
+    "What am I not saying to",
+    "What would happen if I trusted",
+    "What's the hidden track in my thing with"
    ]
   },
   "dis": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "What would happen if I stopped playing it cool?",
-    "Which of my love rules is ready to be broken?",
-    "What's the boldest thing I could say to them right now?",
-    "What am I secretly hoping they'll notice?",
-    "If my crush had a soundtrack, what's playing?",
-    "What would the most magnetic version of me do next?"
+    "Which red flag have I been calling a personality?",
+    "Who's texting first, and should it be me?",
+    "Am I the plot or the side quest?",
+    "What is my most unhinged romantic instinct trying to say?",
+    "What would they never guess I'm thinking?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "What's the bold move with",
-    "What would happen if I said yes to",
-    "What am I secretly hoping for with",
-    "What's the plot twist in"
+    "Is it worth the drama with",
+    "What does my gut know about",
+    "Who has the upper hand with",
+    "What's the real reason I keep thinking about"
    ]
   }
  },
@@ -998,37 +997,37 @@ const CATS={
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "What am I naturally great at that I keep overlooking?",
-    "What work makes me lose track of time?",
-    "What is my next chapter trying to become?",
-    "Where is my curiosity pointing me?",
-    "What would I build if I knew it would work?",
-    "What's the gift hidden in this setback?"
+    "What am I good at that I keep treating like a party trick?",
+    "What problem would I happily solve for free?",
+    "Which idea keeps following me home?",
+    "What would I try next if nobody was grading it?",
+    "What is my work trying to turn into?",
+    "Who would I be if I charged what I'm worth?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "What's my next real move in",
-    "What strength am I underusing in",
-    "What opportunity is waiting in",
-    "Where is my curiosity leading with"
+    "What's the smartest next move with",
+    "What am I underpricing in",
+    "Who should I be talking to about",
+    "What's the hidden opportunity in"
    ]
   },
   "dis": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "What's the wildest idea I'm sitting on?",
-    "What would I do if I were three times braver?",
-    "Which door have I been too polite to knock on?",
-    "What's my secret superpower at work?",
-    "What would future me be proud I started today?",
-    "If I bet on myself, what's the first move?"
+    "Is this a job or a hostage situation with benefits?",
+    "What idea would I regret not shipping?",
+    "Is my side project secretly the main project?",
+    "What would I build out of pure spite and good taste?",
+    "Which meeting could have been a song?",
+    "What happens if I send the bold email?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "What's the bold play in",
-    "What would a fearless version of me do about",
-    "What rule could I rewrite in",
-    "What's the hidden advantage in"
+    "What's the power move with",
+    "What's my leverage in",
+    "What am I too polite about in",
+    "What would the fearless version of me do with"
    ]
   }
  },
@@ -1039,35 +1038,37 @@ const CATS={
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "What pattern in my life is quietly trying to get my attention?",
-    "What synchronicity am I supposed to notice?",
-    "What is my intuition whispering right now?",
-    "Is this moment a beginning in disguise?",
-    "What message is hiding in my dreams lately?"
+    "What keeps showing up in my life on repeat, and why?",
+    "Which coincidence can't I stop thinking about?",
+    "What did my last dream want me to know?",
+    "What is hiding in plain sight right now?",
+    "What question am I really asking?",
+    "What is the song stuck in my head trying to say?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "What's hiding in plain sight in",
-    "What is my intuition saying about",
-    "What door is quietly opening in"
+    "What's the hidden meaning behind",
+    "Why do I keep running into",
+    "What's the secret in",
+    "What is the sign in"
    ]
   },
   "dis": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "What would happen if I followed the next sign without overthinking?",
-    "What coincidence is actually a clue?",
-    "What does my gut know that my brain is arguing with?",
-    "What would the universe say if it could text me?",
-    "Which strange little detail is the key to this?",
-    "What am I being nudged toward right now?"
+    "Is it fate, or am I just refreshing the page?",
+    "Who's thinking about me right now?",
+    "What does everyone know except me?",
+    "Is this a sign, or am I being dramatic?",
+    "What would my phone say about me if it could talk?",
+    "What's the real story behind the vibe shift?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "What's the plot twist in",
-    "What clue have I missed in",
-    "What is the universe nudging me toward in",
-    "What's the secret meaning of"
+    "What's really going on with",
+    "Who knows the truth about",
+    "Is it a coincidence that",
+    "What am I missing about"
    ]
   }
  },
@@ -1078,37 +1079,37 @@ const CATS={
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "Who am I becoming this year?",
-    "What is quietly on its way to me?",
-    "What will I be grateful I started now?",
-    "What does my happiest future self want me to know?",
-    "What season of life am I stepping into?",
-    "What dream is closer than I think?"
+    "What is quietly lining up for me?",
+    "What will I thank myself for a year from now?",
+    "What does my best ordinary day look like?",
+    "Which door is about to open?",
+    "What am I ready to let get easier?",
+    "Where would I be if I trusted my timing?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "What's coming for me in",
-    "What should I make room for in",
-    "What would my future self whisper about",
-    "What is unfolding in"
+    "What's waiting for me in",
+    "How will it turn out with",
+    "What should I say yes to in",
+    "What's next for"
    ]
   },
   "dis": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "What would my life look like if I said yes to everything for a month?",
-    "Which wild dream deserves a real plan?",
-    "What surprise is my future cooking up?",
-    "What's the most exciting thing that could happen next?",
-    "What would I do if I couldn't fail?",
-    "Where will I be dancing a year from now?"
+    "What plot twist is coming for me?",
+    "What's my main-character move this month?",
+    "Who's going to be shocked by what I do next?",
+    "What will I be smug about next year?",
+    "Which chapter am I about to skip ahead to?",
+    "What am I one decision away from?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "What's the biggest surprise waiting in",
-    "What wild idea fits",
-    "What would happen if I went all in on",
-    "What adventure is hiding in"
+    "What's the twist with",
+    "What happens if I go all in on",
+    "Who will be surprised by",
+    "What's the shortcut to"
    ]
   }
  },
@@ -1119,37 +1120,37 @@ const CATS={
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "What part of me is asking to be seen?",
-    "What do I need more of right now?",
-    "What am I proud of that I never say out loud?",
-    "Which version of me is showing up today?",
-    "What makes me feel most like myself?",
-    "What would I tell my younger self about this moment?"
+    "What part of me is asking for more airtime?",
+    "What do I do when I think no one's watching?",
+    "What is my mood actually about today?",
+    "What would I hear if I listened to myself like a friend?",
+    "Which version of me is running the show right now?",
+    "What am I proud of that I never say out loud?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "What do I need to hear about",
-    "What is quietly shifting in",
-    "What am I ready to let go of in",
-    "What part of me is waking up in"
+    "What does my mood know about",
+    "Why do I keep",
+    "What part of me wants",
+    "What's beautiful about how I"
    ]
   },
   "dis": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "What's my main-character moment this week?",
-    "What would I do if no one were watching?",
-    "Which of my quirks is secretly my best quality?",
-    "What's the most fun version of me up to right now?",
-    "What would I do with a full day just for me?",
-    "What am I ready to stop apologizing for?"
+    "What's my villain origin story, and is it any good?",
+    "What am I overthinking for sport?",
+    "Which of my habits deserves a standing ovation?",
+    "What's my most underrated trait?",
+    "What would my inner critic say if it got fired?",
+    "What would I do with a full tank of nerve?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "What's my main-character energy in",
-    "What would I dare to try in",
-    "What's secretly brilliant about",
-    "What's the fun answer to"
+    "What's the real reason I",
+    "What would happen if I stopped",
+    "What's my secret talent for",
+    "What am I too hard on myself about"
    ]
   }
  },
@@ -1160,37 +1161,37 @@ const CATS={
   "vibe": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "What is my style trying to say about who I'm becoming?",
-    "What look makes me feel most like myself?",
-    "Is it time for a new era?",
-    "What color is my mood this season?",
-    "What would I wear to meet my future self?",
-    "What detail would make this outfit feel like me?"
+    "What is my style saying before I speak?",
+    "What would I wear if I dressed for my next chapter?",
+    "What color is my mood today?",
+    "What does my wardrobe know about me?",
+    "Which version of me should get dressed today?",
+    "What signature thing am I ready to own?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
-    "What's my look for",
+    "What's the vibe for",
     "What should I wear to",
-    "What's my era for",
-    "What does my style say about"
+    "What does my look say about",
+    "What's the energy for"
    ]
   },
   "dis": {
    "qs": [
     "What is the universe trying to tell me right now?",
-    "What's the boldest thing I could wear this week?",
-    "Which trend should I start instead of follow?",
-    "What would my style be if I were a song?",
-    "Is it a cowboy-boots kind of day?",
-    "What would a fearless stylist put me in?",
-    "What's my signature move?"
+    "Is eyeliner a personality?",
+    "What would my outfit say in a fight?",
+    "Am I dressing for the job or the music video?",
+    "What's my aesthetic's evil twin?",
+    "What would get me stopped on the street today?",
+    "Which trend am I secretly into?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
+    "Am I overdressed for",
     "What's the bold look for",
-    "What's the statement piece for",
-    "What would turn heads at",
-    "What's my signature for"
+    "What's the dramatic choice for",
+    "Should I go full send on"
    ]
   }
  }

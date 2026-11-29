@@ -344,6 +344,11 @@ function liner(s,bd,isDis){const el=$("log");if(!el)return;const h=hash(s[0]+las
   btn.onclick=async()=>{if(deferred){deferred.prompt();try{await deferred.userChoice}catch(e){}deferred=null;return}sheet.hidden=false};
   $("a2hsClose").onclick=()=>{sheet.hidden=true};sheet.onclick=e=>{if(e.target===sheet)sheet.hidden=true};
   addEventListener("appinstalled",()=>{btn.hidden=true})})();
-if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("/sw.js").catch(()=>{});
+if("serviceWorker" in navigator&&location.protocol==="https:"){
+  /* Home-screen installs check for a new version every launch and reload once onto it,
+     so they always match the browser. */
+  const hadCtl=!!navigator.serviceWorker.controller;let swReloaded=false;
+  navigator.serviceWorker.addEventListener("controllerchange",()=>{if(hadCtl&&!swReloaded){swReloaded=true;location.reload()}});
+  navigator.serviceWorker.register("/sw.js",{updateViaCache:"none"}).then(r=>{r.update();document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")r.update()})}).catch(()=>{})}
 
 try{window.__stage("ready")}catch(e){}
