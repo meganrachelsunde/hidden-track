@@ -9,7 +9,7 @@ const VERD={Y:"Yes",N:"No",W:"Not yet",G:"Go",L:"Let it go"};
 
 const $=id=>document.getElementById(id);
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
-let cat=null,ck=null,petty=true,last=null,lastQ="",pair=null,actx=null;
+let cat=null,ck=null,petty=true,last=null,lastQ="",lastFq=0,pair=null,actx=null;
 function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
 function rng(seed){let a=seed>>>0;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 let show=function(v){["intro","cats","ask","ans"].forEach(x=>$("v-"+x).hidden=x!==v);const el=$("v-"+v);setTimeout(()=>{const top=el.getBoundingClientRect().top;if(top>innerHeight*.7||top<0)scrollTo({top:Math.max(0,top+scrollY-innerHeight*.35),behavior:"smooth"})},16)}
@@ -160,17 +160,16 @@ const day=new Date().toISOString().slice(0,10);
 const dayDrift=Math.pow(2,((hash(day)%160)-80)/1000);
 const qHz=q=>hzOf(norm(q)+ck)*dayDrift;
 const sHz=s=>s.hz||hzOf(s[0]+s[1]);
-/* Short memory: the same question on the same day keeps its song; otherwise the record
-   won't repeat any of your recent answers. Stored only in this browser. */
+/* Every press is a new take: the question's pitch gets a fresh drift on each spin, so asking
+   again (even the same question) lands somewhere new. Recent answers are remembered in this
+   browser and skipped, so the record works through the catalog instead of looping. */
 const MEM={get(k,d){try{return JSON.parse(localStorage.getItem("ht."+k))||d}catch(e){return d}},set(k,v){try{localStorage.setItem("ht."+k,JSON.stringify(v))}catch(e){}}};
-function choose(q,fq,songs=SONGS,ns=""){const key=ns+norm(q)+"|"+ck+"|"+day,asked=MEM.get("asked",{}),id=s=>s[0]+"|"+s[1];
+const takeHz=q=>hzOf(norm(q)+ck+"|"+Date.now()+"|"+Math.random())*dayDrift;
+function choose(q,fq,songs=SONGS,ns=""){const id=s=>s[0]+"|"+s[1];
   const ranked=songs.map(s=>[cents(fq,sHz(s)),s]).sort((a,b)=>a[0]-b[0]);
-  const prev=asked[key]&&songs.find(s=>id(s)===asked[key]);
-  if(prev)return[prev,ranked.find(r=>r[1]===prev)[0]];
-  const recent=MEM.get(ns+"recent",[]),keep=Math.min(40,songs.length-1);
+  const recent=MEM.get(ns+"recent2",[]),keep=Math.max(1,Math.min(400,Math.floor(songs.length*.6)));
   const pickR=ranked.find(r=>!recent.includes(id(r[1])))||ranked[0],pid=id(pickR[1]);
-  MEM.set(ns+"recent",[pid,...recent.filter(t=>t!==pid)].slice(0,keep));
-  asked[key]=pid;const ks=Object.keys(asked);if(ks.length>200)delete asked[ks[0]];MEM.set("asked",asked);
+  MEM.set(ns+"recent2",[pid,...recent.filter(t=>t!==pid)].slice(0,keep));
   return[pickR[1],pickR[0]]}
 /* The Dis Track: a song outside Side A, from the slice of DIS whose verdict opposes Side A's. */
 function chooseDis(q,fq,a){const want=OPP[a[2]]||"N",pool=DIS.filter(d=>d[2]===want);return choose(q,fq,pool.length?pool:DIS,"dis|")}
@@ -212,8 +211,8 @@ function crackle(){try{const a=ac(),n=Math.floor(a.sampleRate*1.6),buf=a.createB
 /* ================= spin + reveal ================= */
 function spin(){
   const q=$("qin").value.trim();if(!q)return;
-  const fq=qHz(q);const [a,ad]=choose(q,fq);const [d,dd]=chooseDis(q,fq,a);
-  pair={a,dis:d};lastQ=q;const best=petty?d:a,bd=petty?dd:ad;
+  const fq=takeHz(q);const [a,ad]=choose(q,fq);const [d,dd]=chooseDis(q,fq,a);
+  pair={a,dis:d};lastQ=q;lastFq=fq;const best=petty?d:a,bd=petty?dd:ad;
   const fs=sHz(best);
   $("spin").disabled=true;$("random").disabled=true;
   setSpeed(45);setArm(19,true);scope.f1=fq;scope.mode="sweep";tone(fq,fs);
@@ -332,7 +331,7 @@ sizeAll();requestAnimationFrame(raf);setTimeout(()=>frame(performance.now()),0);
    A short readout above the reading. Playful, a little nosy, never the same twice in a row. */
 function liner(s,bd,isDis){const el=$("log");if(!el)return;const h=hash(s[0]+lastQ);
   const sure=Math.max(61,Math.min(99,Math.round(99-(bd||0)/6-(h>>>9)%23)));
-  el.innerHTML=`<span>› question ${fmt(qHz(lastQ))} · song ${fmt(sHz(s))} · drift ${Math.round(bd||0)}¢</span>`+
+  el.innerHTML=`<span>› question ${fmt(lastFq||qHz(lastQ))} · song ${fmt(sHz(s))} · drift ${Math.round(bd||0)}¢</span>`+
     `<span class="vd">verdict: <b>${VERD[s[2]]||"?"}</b> · certainty ${sure}%</span>`}
 
 /* ================= add to home screen =================
