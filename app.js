@@ -20,7 +20,15 @@ function hint(){const h=$("hint");if(!h)return;let t;
   else if(!$("v-ask").hidden)t=$("qin").value.trim()?"Now press the record":"Type below, then press the record";
   else t="Press the record to ask another";
   h.querySelector("span").textContent=t}
-const _show=show;show=v=>{_show(v);hint()};
+const _show=show;let view="intro";show=v=>{_show(v);view=v;const b=$("back");if(b)b.hidden=v==="intro";hint();
+  if(v!=="intro"&&!(history.state&&history.state.ht)){try{history.pushState({ht:1},"")}catch(_){}}};
+/* Back: one step up — answer → question, question → categories, categories → start.
+   The phone's own back gesture does the same instead of leaving the app. */
+function goBack(){if(busy())return false;
+  if(view==="ans"){liftArm();show("ask");syncDrop()}else if(view==="ask"){$("field").classList.remove("open");show("cats")}else if(view==="cats")show("intro");
+  return view!=="intro"}
+try{history.replaceState({root:1},"")}catch(_){}
+addEventListener("popstate",()=>{if(view==="intro")return;if(goBack()){try{history.pushState({ht:1},"")}catch(_){}}});
 
 /* ================= record rendering ================= */
 const REC={el:$("rec"),ctx:null,S:0,base:null,disc:null,sheen:null,ang:0,rpm:33.333,target:33.333,
@@ -267,6 +275,7 @@ function drawRipples(now){rx.clearRect(0,0,innerWidth,innerHeight);
     if(scope.mode==="idle"||scope.mode==="hold"){scope.mode="hold";scope.amp=p;scope.f1=110*Math.pow(2,p*2.6);readout(fmt(scope.f1),p>=1?"RELEASE":"HOLDING","",p>=1)}
     if(p>=1&&!hold.buzz){hold.buzz=1;buzz.full()}}}
 const busy=()=>$("random").disabled;
+$("back").onclick=()=>goBack();
 function startHold(x,y){if(busy()||hold)return;hold={x,y,t0:performance.now(),last:0,p:0};heldFrom=REC.target;REC.target=0;armFrom=ARM.target;setArm(19,true);deck.classList.add("held");buzz.press();addRing(x,y,0);hum.start()}
 let lastGo=0;
 function endHold(e){if(!hold)return;if(!(e&&e.type==="pointercancel"))buzz.release();const p=hold.p,x=hold.x,y=hold.y,cancelled=e&&e.type==="pointercancel";hold=null;hum.stop();REC.target=heldFrom;
