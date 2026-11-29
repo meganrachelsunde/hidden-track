@@ -974,13 +974,12 @@ const CATS={
   },
   "dis": {
    "qs": [
-    "What is the universe trying to tell me right now?",
-    "Am I in love, or just bored and well-lit?",
     "Which red flag have I been calling a personality?",
     "Who's texting first, and should it be me?",
     "Am I the plot or the side quest?",
     "What is my most unhinged romantic instinct trying to say?",
-    "What would they never guess I'm thinking?"
+    "What would they never guess I'm thinking?",
+    "What would they never guess I love about them?"
    ],
    "stems": [
     "What is the universe trying to tell me about",
